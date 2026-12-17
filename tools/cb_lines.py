@@ -24,7 +24,7 @@ def main():
     os.makedirs(cache, exist_ok=True)
     lines = [l.strip() for l in open(script) if l.strip() and l[0] not in '#[']
     m = ChatterboxTTS.from_pretrained(device=DEVICE)
-    import copy; builtin = copy.deepcopy(m.conds)  # Chatterbox's own voice, used for NADIA (Owen 2026-12-16)
+    import copy; builtin = copy.deepcopy(m.conds) if BUILTIN else None  # Chatterbox's own voice, if any character uses it
     for i, l in enumerate(lines[a:a + n], a):
         who, _, raw = l.partition(':'); who = who.strip(); raw = raw.strip()
         p = os.path.join(cache, key(who, raw) + '.wav')
