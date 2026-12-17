@@ -1,7 +1,7 @@
 # Renders a Coincidence episode script into a mixed WAV.
 # python3 render.py <script.txt> <lexicon.txt> <out.wav> [max_lines]
 # Script lines: "SPEAKER: text", "[sting]", "[theme]", "[theme_out]", "[drone]" (bed until next sting), "[beat 1.2]".
-import sys, re, random, wave
+import sys, os, re, random, wave
 import numpy as np, sherpa_onnx as so
 
 SR = 24000
@@ -89,7 +89,7 @@ def clean(text):
 
 def main():
     script, lexicon, out = sys.argv[1:4]; maxl = int(sys.argv[4]) if len(sys.argv) > 4 else 10 ** 9
-    tts = tts_engine(lexicon)
+    tts = None if os.environ.get('VOICE_DIR') else tts_engine(lexicon)
     items = [l.strip() for l in open(script) if l.strip() and not l.startswith('#')][:maxl]
     voice, music = [], []  # (start sample, array)
     pos = 0.0; prev = None; bed_start = None
@@ -113,8 +113,15 @@ def main():
         sid, speed, gain = CAST[who]
         text = clean(text)
         sp = speed + (0.05 if '!' in text else 0)
-        g = tts.generate(text, sid=sid, speed=sp)
-        a = np.array(g.samples, dtype=np.float32)
+        vd = os.environ.get('VOICE_DIR')
+        if vd:  # lines voiced by cb_lines.py (Chatterbox); key is over the raw line text, tags included
+            import hashlib, soundfile
+            raw = it.partition(':')[2].strip()
+            a = soundfile.read(os.path.join(vd, hashlib.sha1(f'{who}|{raw}'.encode()).hexdigest()[:16] + '.wav'), dtype='float32')[0]
+            a = a[np.argmax(np.abs(a) > 0.01):len(a) - np.argmax(np.abs(a[::-1]) > 0.01)]  # trim silence
+        else:
+            g = tts.generate(text, sid=sid, speed=sp)
+            a = np.array(g.samples, dtype=np.float32)
         if len(a) == 0: print('EMPTY:', text, file=sys.stderr); continue
         a = a / (np.sqrt(np.mean(a ** 2)) + 1e-9) * 0.08 * gain
         gap = 0.0 if prev is None else (0.32 if prev == who else rng.uniform(0.10, 0.28))

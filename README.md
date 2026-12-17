@@ -6,7 +6,13 @@ A private learning podcast. Feed: https://ot-11.github.io/fusion-podcast/feed.xm
 - `scripts/` episode scripts (`SPEAKER: line`, `[sting]`, `[theme]`, `[drone]`, `[beat 1.2]`, `[theme_out]`)
 - `tools/` the pipeline
 
-## Voices
+## Voices (current: Chatterbox, free)
+Owen wants human-sounding voices at no cost. Each line is voiced by Chatterbox (ResembleAI, open source) cloning a reference clip in `tools/voices/` (Maya af_heart, Eli am_michael, Nadia af_kore, Reid bm_george, all made with Kokoro). Inline `[tags]` raise or lower expressiveness.
+1. `uv venv --python 3.11 cb && VIRTUAL_ENV=cb uv pip install chatterbox-tts 'setuptools<81'` (Hugging Face hosts incl. us.aws.cdn.hf.co must be allowed).
+2. `HF_HUB_DISABLE_XET=1 cb/bin/python tools/cb_lines.py scripts/epNN.txt /tmp/lines` (about 3.7x realtime on 4 CPU cores; cached per line, so it resumes).
+3. `VOICE_DIR=/tmp/lines python3 tools/render.py scripts/epNN.txt /tmp/lexicon.txt /tmp/epNN.wav` mixes music and stings.
+
+### Paid alternative (unused)
 Human voices come from ElevenLabs Eleven v3 (Text to Dialogue): `python3 tools/render_eleven.py scripts/epNN.txt /tmp/epNN.wav`. The key is a Network secret on `api.elevenlabs.io` (header `xi-api-key`); the proxy adds it, so no key is in code. Inline tags like `[laughs]`, `[jumping in]`, `[sighs]` direct the performance; dashes mark interruptions. Chunks are cached in `.cache/eleven/` so reruns only pay for changed text. `--dry` checks the script without calling the API.
 
 The free fallback is Kokoro (`render.py`, steps below), which strips the tags.
