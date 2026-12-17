@@ -1,0 +1,13 @@
+[
+  {
+    "n": 1,
+    "slug": "ep01",
+    "title": "1. The Liver That Moved Into the Lung",
+    "date": "2026-12-17T01:00:00Z",
+    "summary": "A hot spot in the lung that the CT can't find. Why PET needs a CT at all, why depth doesn't matter in PET but does in SPECT, how Hounsfield units become 511 keV attenuation, the breathing-mismatch trap, low-dose vs diagnostic CT, and why PET/MR had to fake a CT. Topics: attenuation correction, HU arithmetic, 1/root-dose noise, SUV.",
+    "sources": [
+      "Osman MM et al. Clinically significant inaccurate localization of lesions with PET/CT: frequency in 300 patients. J Nucl Med 2003;44(2):240-243.",
+      "Samarin A et al. PET/MR imaging of bone lesions: implications for PET quantification from imperfect attenuation correction. Eur J Nucl Med Mol Imaging 2012 (doi 10.1007/s00259-012-2113-0)."
+    ]
+  }
+]

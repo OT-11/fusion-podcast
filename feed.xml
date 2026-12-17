@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Fusion: CT x Molecular Imaging</title>
+    <link>https://ot-11.github.io/fusion-podcast/</link>
+    <atom:link href="https://ot-11.github.io/fusion-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-ca</language>
+    <description>A private learning show. A host, a physicist, a clinician and a steelman debater argue their way through CT, PET and SPECT, and how they fuse into one machine. Drama in the framing, exact facts in the content.</description>
+    <itunes:author>Fusion</itunes:author>
+    <itunes:image href="https://ot-11.github.io/fusion-podcast/cover.jpg"/>
+    <itunes:category text="Science"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>1. The Liver That Moved Into the Lung</title>
+      <description>A hot spot in the lung that the CT can&#x27;t find. Why PET needs a CT at all, why depth doesn&#x27;t matter in PET but does in SPECT, how Hounsfield units become 511 keV attenuation, the breathing-mismatch trap, low-dose vs diagnostic CT, and why PET/MR had to fake a CT. Topics: attenuation correction, HU arithmetic, 1/root-dose noise, SUV.
+
+Sources:
+Osman MM et al. Clinically significant inaccurate localization of lesions with PET/CT: frequency in 300 patients. J Nucl Med 2003;44(2):240-243.
+Samarin A et al. PET/MR imaging of bone lesions: implications for PET quantification from imperfect attenuation correction. Eur J Nucl Med Mol Imaging 2012 (doi 10.1007/s00259-012-2113-0).</description>
+      <itunes:summary>A hot spot in the lung that the CT can&#x27;t find. Why PET needs a CT at all, why depth doesn&#x27;t matter in PET but does in SPECT, how Hounsfield units become 511 keV attenuation, the breathing-mismatch trap, low-dose vs diagnostic CT, and why PET/MR had to fake a CT. Topics: attenuation correction, HU arithmetic, 1/root-dose noise, SUV.
+
+Sources:
+Osman MM et al. Clinically significant inaccurate localization of lesions with PET/CT: frequency in 300 patients. J Nucl Med 2003;44(2):240-243.
+Samarin A et al. PET/MR imaging of bone lesions: implications for PET quantification from imperfect attenuation correction. Eur J Nucl Med Mol Imaging 2012 (doi 10.1007/s00259-012-2113-0).</itunes:summary>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">fusion-ep01</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:00 +0000</pubDate>
+      <enclosure url="https://ot-11.github.io/fusion-podcast/episodes/ep01.mp3" length="17087056" type="audio/mpeg"/>
+      <itunes:duration>00:23:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,17 @@
+# Fusion: CT x Molecular Imaging
+
+A private learning podcast. Feed: https://ot-11.github.io/fusion-podcast/feed.xml (unlisted: `itunes:block` keeps it out of Apple's directory).
+
+- `episodes/` MP3s and `episodes.json` (titles, summaries, sources)
+- `scripts/` episode scripts (`SPEAKER: line`, `[sting]`, `[theme]`, `[drone]`, `[beat 1.2]`, `[theme_out]`)
+- `tools/` the pipeline
+
+## Make an episode
+1. `pip install sherpa-onnx numpy pillow`; download `kokoro-multi-lang-v1_0.tar.bz2` from the sherpa-onnx `tts-models` release and unpack it to `/home/user/tts/` (path is set in `render.py` and `lexgen.py`).
+2. Write `scripts/epNN.txt`. Fact-check every number against a source; add sources to `episodes.json`.
+3. `sed 's/-/ /g' scripts/epNN.txt > /tmp/x.txt && python3 tools/lexgen.py /tmp/x.txt /tmp/lexicon.txt` (adds missing words; Kokoro silently skips unknown words, so the list of missing words must be empty).
+4. `python3 tools/render.py scripts/epNN.txt /tmp/lexicon.txt /tmp/epNN.wav`
+5. `ffmpeg -i /tmp/epNN.wav -af loudnorm=I=-16:TP=-1.5:LRA=11 -ar 44100 -ac 1 -b:a 96k episodes/epNN.mp3`
+6. Add the entry to `episodes.json`, run `python3 tools/build_feed.py`, commit, push to main.
+
+Cast: Maya (host, product lens, af_heart), Eli (physicist, intellectually honest, states confidence, am_michael), Nadia (clinician, patient stakes, bf_emma), Reid (steelmans both sides then lands, bm_george).
