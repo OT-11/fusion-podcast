@@ -10,7 +10,7 @@ def dur(p):
     return f'{int(s // 3600):02d}:{int(s % 3600 // 60):02d}:{int(s % 60):02d}'
 items = []
 for e in sorted(eps, key=lambda e: e['n'], reverse=True):
-    mp3 = f"episodes/{e['slug']}.mp3"
+    mp3 = f"episodes/{e['slug']}" + (f"-v{e['rev']}" if e.get('rev', 1) > 1 else '') + '.mp3'
     desc = e['summary'] + '\n\nSources:\n' + '\n'.join(e.get('sources', []))
     pub = format_datetime(datetime.fromisoformat(e['date'].replace('Z', '+00:00')))
     items.append(f"""    <item>
@@ -19,7 +19,7 @@ for e in sorted(eps, key=lambda e: e['n'], reverse=True):
       <itunes:summary>{html.escape(desc)}</itunes:summary>
       <itunes:episode>{e['n']}</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <guid isPermaLink="false">fusion-{e['slug']}</guid>
+      <guid isPermaLink="false">fusion-{e["slug"]}-{e.get("rev",1)}</guid>
       <pubDate>{pub}</pubDate>
       <enclosure url="{BASE}{mp3}" length="{os.path.getsize(mp3)}" type="audio/mpeg"/>
       <itunes:duration>{dur(mp3)}</itunes:duration>
