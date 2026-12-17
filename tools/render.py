@@ -83,6 +83,7 @@ def tts_engine(lexicon):
     return so.OfflineTts(cfg)
 
 def clean(text):
+    text = re.sub(r'\[[^\]]*\]', '', text)  # ElevenLabs performance tags
     text = text.replace('-', ' ').replace('?!', '!').replace('"', '')
     return re.sub(r'\s+', ' ', text).strip()
 
@@ -139,4 +140,5 @@ def main():
     w.writeframes((mix * 32767).astype(np.int16).tobytes()); w.close()
     print(f'{out}: {n / SR / 60:.1f} min, {len(voice)} lines')
 
-main()
+if __name__ == '__main__':
+    main()

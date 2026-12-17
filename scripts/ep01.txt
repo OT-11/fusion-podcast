@@ -3,103 +3,103 @@
 # Cast: MAYA host (af_heart), ELI physicist (am_michael), NADIA clinician (bf_emma), REID the steelman (bm_george)
 
 [drone]
-NADIA: Tumour board. Seven forty in the morning. Coffee's terrible, room's packed.
+NADIA: [quietly] Tumour board. Seven forty in the morning. Coffee's terrible, room's packed.
 NADIA: Up on the screen is a sixty-two year old man. Colorectal cancer, treated a year ago. He's here for a restaging PET CT.
 NADIA: And the reading radiologist says, very calmly: new F D G avid nodule, right lung base. Standardized uptake value of six.
 [beat 0.8]
 NADIA: You can feel the room shift. A new lung lesion in this man changes everything. It's a different stage. It's a different conversation with his family. The surgeon is already reaching for the next slide.
 [beat 0.6]
-NADIA: And then a resident at the back, quiet voice, says: I'm sorry, but... I can't find the nodule on the CT.
+NADIA: And then a resident at the back, quiet voice, says... [hesitant] I'm sorry, but... I can't find the nodule on the CT.
 [beat 1.2]
 NADIA: The PET says there's a hot spot in the lung. The CT, from the same machine, same table, same morning, says the lung is clean.
-NADIA: One of them is lying.
+NADIA: [slowly] One of them is lying.
 [sting]
 [theme]
-MAYA: Welcome to Fusion! The show where CT and molecular imaging stop being two subjects and start being one story. I'm Maya. I run product, which means my job is to ask "so what?" until someone gives me a real answer.
+MAYA: [energetic] Welcome to Fusion! The show where CT and molecular imaging stop being two subjects and start being one story. I'm Maya. I run product, which means my job is to ask "so what?" until someone gives me a real answer.
 MAYA: With me, as always, three people who will not let me get away with anything. Eli, our physicist.
-ELI: Hello. I brought equations. I'm sorry in advance.
-MAYA: Nadia, who actually reads these scans for a living.
+ELI: [chuckles] Hello. I brought equations. I'm sorry in advance.
+MAYA: [laughs] Nadia, who actually reads these scans for a living.
 NADIA: And who has sat in that exact tumour board. More than once.
 MAYA: And Reid, whose job is to argue the other side of literally everything.
-REID: I'm not contrarian. I just think every idea deserves its best opponent. Today, that's me.
+REID: [dry] I'm not contrarian. I just think every idea deserves its best opponent. Today, that's me.
 MAYA: Okay. Nadia, you left us on a cliffhanger. The PET says hot spot in the lung. The CT says no nodule. One of them is lying. Which one?
-NADIA: Not yet. I'm making you earn it.
+NADIA: [playful] Oh, not yet. I'm making you earn it.
 MAYA: Fine. Then here's today's big question, and it's the question this whole show is built on. Is a PET CT scanner one machine? Or is it two machines that happen to share a table?
-REID: Two machines. Obviously. One makes pictures of anatomy, one makes pictures of metabolism, and somebody overlays them so the radiologist can point at things. Done. Fusion is a convenience feature.
-ELI: And that is exactly the answer I want to destroy in the next thirty minutes.
-REID: Good. Try.
+REID: [jumping in] Two machines. Obviously. One makes pictures of anatomy, one makes pictures of metabolism, and somebody overlays them so the radiologist can point at things. Done. Fusion is a convenience feature.
+ELI: [laughs] And that is exactly the answer I want to destroy in the next thirty minutes.
+REID: [amused] Good. Try.
 [sting]
 MAYA: Segment one. Why does PET need a CT at all? Eli, set it up.
-ELI: Okay. Let's build a PET event from scratch. A fluorine eighteen atom sitting in a tumour throws out a positron. The positron travels maybe a millimetre, bumps into an electron, and they annihilate. Out come two photons, five hundred and eleven k e V each, flying in almost exactly opposite directions.
+ELI: [excited] Okay. Let's build a PET event from scratch. A fluorine eighteen atom sitting in a tumour throws out a positron. The positron travels maybe a millimetre, bumps into an electron, and they annihilate. Out come two photons, five hundred and eleven k e V each, flying in almost exactly opposite directions.
 MAYA: Back to back.
 ELI: Back to back. And the scanner only believes it was real if it catches both of them, on opposite sides of the ring, within a few billionths of a second. That's called a coincidence. Remember that word, it's going to matter.
-MAYA: Noted.
+MAYA: [laughs] Noted.
 ELI: Now. Those two photons have to get out of the body. And the body is mostly water, and water eats photons. At five hundred and eleven k e V, the attenuation coefficient of water is about point zero nine six per centimetre. Call it point one.
-REID: Numbers already. It's minute four.
-ELI: It's one number, Reid. Point one per centimetre. Here's what it means. The half-value layer, the thickness of water that stops half the photons, is point six nine three divided by mu. Point six nine three divided by point zero nine six. About seven centimetres.
+REID: [sighs] Numbers already. It's minute four.
+ELI: [laughing] It's one number, Reid. Point one per centimetre. Here's what it means. The half-value layer, the thickness of water that stops half the photons, is point six nine three divided by mu. Point six nine three divided by point zero nine six. About seven centimetres.
 MAYA: So every seven centimetres of patient, half the photons are gone.
-ELI: Every seven centimetres, you lose half. Seven centimetres, half survive. Fourteen, a quarter. Twenty one, an eighth. It's exponential. It does not care how you feel about it.
-NADIA: And patients are not seven centimetres wide.
-ELI: No. So here's the part I love. Ask yourself: the tumour is somewhere inside the patient. Say it's close to the left side. One photon goes left, it has a short trip out. The other photon goes right, it has a long trip. Which one is more likely to get absorbed?
+ELI: Every seven centimetres, you lose half. [building] Seven centimetres, half survive... Fourteen, a quarter. Twenty one, an eighth. It's exponential. It does not care how you feel about it.
+NADIA: [wry] And patients are not seven centimetres wide.
+ELI: [laughs] No. So here's the part I love. Ask yourself: the tumour is somewhere inside the patient. Say it's close to the left side. One photon goes left, it has a short trip out. The other photon goes right, it has a long trip. Which one is more likely to get absorbed?
 MAYA: The one going the long way.
 ELI: Right. Now, for the event to count, we need both. So the probability that the pair survives is the probability the left photon survives, times the probability the right photon survives. E to the minus mu times the short distance, times e to the minus mu times the long distance.
-MAYA: And when you multiply exponentials...
+MAYA: [thinking] And when you multiply exponentials...
 ELI: You add the exponents. Short distance plus long distance. Which is...
-MAYA: The full width of the patient along that line.
-ELI: The full width! It doesn't matter where along the line the tumour sits. Near the skin, dead centre, it makes no difference. The chance that a pair escapes depends only on the total thickness of body along that line.
+MAYA: [realizing] Oh. The full width of the patient along that line.
+ELI: [excited] The full width! It doesn't matter where along the line the tumour sits. Near the skin, dead centre, it makes no difference. The chance that a pair escapes depends only on the total thickness of body along that line.
 [beat 0.6]
-REID: Wait. Say that again.
+REID: [jumping in] Wait, wait. Say that again.
 ELI: In PET, depth doesn't matter. Only the width of the patient along the line matters.
-REID: That's... genuinely weird. I'd have bet money that a deep tumour is harder to see than a shallow one.
+REID: [surprised] That's... genuinely weird. I'd have bet money that a deep tumour is harder to see than a shallow one.
 ELI: In SPECT, you'd win that bet. Hold that thought, because it comes back in a few minutes and it's the best trick in this whole episode.
 MAYA: Okay, give me the size of the problem. How bad is it in a real person?
 ELI: Take a line through a big abdomen. Forty centimetres. Mu times L is point zero nine six times forty. About three point eight. E to the minus three point eight is about two percent.
-MAYA: Two percent?!
+MAYA: [shocked] Two percent?!
 ELI: Two percent of the pairs along that line make it out. Ninety-eight percent are lost or scattered. Now take a line through the neck, maybe twelve centimetres. E to the minus one point two. About thirty percent survive.
 NADIA: So without correction, the same tumour, with the same metabolism, would look roughly fifteen times brighter in the neck than in the middle of the belly.
 ELI: Give or take. The correction factors along the widest lines run into the tens.
 MAYA: Okay, here's my "so what". This is the number that the hospital cares about, right? Because the standardized uptake value, the SUV, the number the oncologist writes in the chart, is a measure of brightness.
 NADIA: Exactly. SUV is: how much activity is in this tissue, divided by how much we injected per kilo of patient. If the scanner gets the attenuation wrong, the activity is wrong, and the SUV is wrong. And that SUV is what decides "the treatment is working" versus "the treatment is failing".
-REID: Okay, but let me steelman the old way for a second. PET existed before CT was bolted onto it. People did attenuation correction then. So why do we need the CT?
+REID: [skeptical] Okay, but let me steelman the old way for a second. PET existed before CT was bolted onto it. People did attenuation correction then. So why do we need the CT?
 ELI: Great question, and the history is the answer. Before PET CT, scanners used a radioactive rod. A germanium sixty-eight source rotated around the patient, and you measured how much got through. A transmission scan.
-REID: So, a CT made of radioactivity.
-ELI: A really slow, really noisy CT made of radioactivity. It added many minutes per patient and the map was grainy. Then in the late nineties, David Townsend and Thomas Beyer built a prototype that put a real CT in front of a PET ring. The X-ray CT gave you a crisp attenuation map in seconds instead of minutes.
+REID: [laughs] So, a CT made of radioactivity.
+ELI: [laughing] A really slow, really noisy CT made of radioactivity. It added many minutes per patient and the map was grainy. Then in the late nineties, David Townsend and Thomas Beyer built a prototype that put a real CT in front of a PET ring. The X-ray CT gave you a crisp attenuation map in seconds instead of minutes.
 NADIA: And as a bonus, the anatomy was right there, already lined up.
-REID: Hmm. So the "fusion" bonus I was calling the whole point...
+REID: [slowly] Hmm. So the "fusion" bonus I was calling the whole point...
 ELI: Was the bonus. The engineering point was the attenuation map. The CT is the ruler PET uses to measure itself.
-MAYA: Okay, I'm writing that down. The CT is the ruler PET uses to measure itself.
+MAYA: [impressed] Okay, I'm writing that down. The CT is the ruler PET uses to measure itself.
 [sting]
-MAYA: Eli, you promised us a trick. The SPECT trick.
+MAYA: [eager] Eli, you promised us a trick. The SPECT trick.
 ELI: Yes. So SPECT, the gamma camera. Technetium ninety-nine m. One photon per decay, at one hundred and forty k e V. Not a pair. One.
 MAYA: So the multiplying trick doesn't work.
 ELI: Exactly. With one photon, the only thing that matters is how much tissue lies between the source and the camera on that one path. So depth matters. A lot. And at one forty k e V water is hungrier. Mu is about point one five per centimetre. Half-value layer about four and a half centimetres.
 NADIA: And this is where it hurts in cardiology. Myocardial perfusion SPECT. In a lot of men, the diaphragm and the gut sit under the inferior wall of the heart. Photons from that wall get soaked up. The wall looks dim.
 MAYA: And dim means...
-NADIA: Dim looks like poor blood flow. Like a blockage. You can manufacture a fake perfusion defect out of pure physics.
+NADIA: [serious] Dim looks like poor blood flow. Like a blockage. You can manufacture a fake perfusion defect out of pure physics.
 REID: And in women?
 NADIA: Breast tissue lies over the anterior wall. Same story, different wall. False anterior defects. Which is a big part of why SPECT CT, and attenuation correction with CT, matters in cardiac imaging. It's one of the few places where a CT the patient barely notices directly prevents a wrong diagnosis.
 MAYA: So, the one-line version for me. In PET, the problem is width, in SPECT the problem is depth. Both need a map of the body. CT is the map.
 ELI: That's the episode in one sentence. Everything else is the fine print.
-REID: I'd like to read the fine print.
-MAYA: Of course you would.
+REID: [dry] I'd like to read the fine print.
+MAYA: [laughs] Of course you would.
 [sting]
 MAYA: Segment two. Translation. Eli, the CT knows about X-rays. The PET needs to know about five-eleven photons. How do you get from one to the other?
 ELI: This is the part almost nobody outside the physics room thinks about. CT measures attenuation with an X-ray beam that behaves like roughly sixty to seventy k e V photons. PET needs attenuation at five hundred and eleven. Different energy, different physics.
-REID: Can't you just scale it? Multiply by some number?
+REID: [jumping in] Can't you just scale it? Multiply by some number?
 ELI: For soft tissue, nearly. At CT energies the main interaction in water and soft tissue is Compton scattering, and Compton is mostly about how many electrons are in the way. That carries over nicely to five-eleven. Water's mu at CT energy is about point two, at PET energy about point one. Roughly a factor of two.
 ELI: But bone is the troublemaker. Bone has calcium. Calcium has a higher atomic number, and at CT energies, high atomic number means extra photoelectric absorption. Bone looks extra bright on CT because of an effect that basically disappears at five-eleven.
 MAYA: So if you just scale bone by the same factor...
 ELI: You over-correct bone. So scanners use what's called bilinear scaling. Two straight lines. One slope for everything from air up to water and soft tissue. A gentler slope above that, for bone. The knee in the line sits near water, around zero to a few tens of H U, depending on the scanner.
-REID: It's a hack.
-ELI: It's a beautifully calibrated hack, published and tested for over twenty years. But yes, it's a model. Which means anything that breaks the model, breaks the correction. Keep that in your pocket for the debate.
-MAYA: Okay, quick numbers moment. You know I always get Hounsfield units wrong.
+REID: [teasing] It's a hack.
+ELI: [mock offended] It's a beautifully calibrated hack, published and tested for over twenty years. But yes, it's a model. Which means anything that breaks the model, breaks the correction. Keep that in your pocket for the debate.
+MAYA: [sheepish] Okay, quick numbers moment. You know I always get Hounsfield units wrong.
 ELI: Hounsfield units are just a percent scale stretched out. H U equals a thousand times the difference between the tissue's mu and water's mu, divided by water's mu. So if a tissue attenuates ten percent more than water...
 MAYA: A thousand times point one. Plus a hundred H U.
 ELI: Plus a hundred. One percent is ten H U. That's it. That's the whole scale. Air is minus a thousand because it attenuates a hundred percent less than water, basically nothing.
 NADIA: And that's why a lesion that goes from thirty to forty H U is a one percent change in attenuation. Tiny. Which is why noise matters so much on CT.
-MAYA: Okay. One percent is ten H U. Got it. I'm going to say that in my sleep.
+MAYA: [laughs] Okay. One percent is ten H U. Got it. I'm going to say that in my sleep.
 [sting]
-MAYA: Back to tumour board. Nadia, the room is waiting. Lung nodule on PET. No nodule on CT. Who was lying?
+MAYA: [dramatic] Back to tumour board. Nadia, the room is waiting. Lung nodule on PET. No nodule on CT. Who was lying?
 NADIA: Neither, technically. They were just looking at different moments of a moving patient.
 NADIA: Here's the key. The CT part of a PET CT is fast. Seconds. It catches the patient at one instant of the breathing cycle. Maybe a deep breath in, if they were told to hold their breath, or wherever they happened to be.
 NADIA: The PET part takes minutes per bed position. The patient is breathing the whole time. So the PET image is a blurred average of every position the liver and diaphragm were in.
@@ -108,35 +108,35 @@ NADIA: Right. And now the attenuation map from that frozen CT gets applied to th
 ELI: So the top of the liver, in the PET data, is sitting in a place the CT map calls lung.
 NADIA: Exactly. And our patient? He had a metastasis at the very top of the liver. The liver dome. On the fused image, that hot spot landed above the diaphragm line on the CT. It looked like it was in the lung base.
 [beat 0.8]
-MAYA: Wait. So the tumour was real, it was just in the wrong organ?
+MAYA: [stunned] Wait. So the tumour was real, it was just in the wrong organ?
 NADIA: It was real. It was liver, not lung. Different staging, different treatment options. That resident at the back of the room saved the patient from being restaged on a lesion that was in the wrong place.
-REID: How often does this actually happen? Because I can imagine a vendor saying this is a weird edge case.
+REID: [skeptical] How often does this actually happen? Because I can imagine a vendor saying this is a weird edge case.
 NADIA: There's a classic study from Johns Hopkins, Osman and colleagues in the Journal of Nuclear Medicine, two thousand three. Three hundred PET CT patients. Six of them, two percent, had liver dome lesions that showed up at the lung base. Two percent sounds small until you're the patient.
 ELI: And it does a second thing too. Where the map calls something lung but the PET data actually came from liver, the scanner thinks there's less tissue to correct for. So it under-corrects. You get a curved dark band right at the dome of the liver and the base of the lung. People call it the banana artifact.
-MAYA: Banana artifact. That's my favourite term so far.
+MAYA: [laughing] Banana artifact. That's my favourite term so far.
 NADIA: And here's the practical trick every good reader uses. You always look at the uncorrected PET images too. The N A C images. Non attenuation corrected. They look weird, the skin is bright, the lungs look hot, the middle of the body is dim. But they don't depend on the CT at all.
-REID: So the uncorrected image is the witness that can't be bribed.
-NADIA: That is exactly how I'd put it. If a hot spot shows up on the corrected image but not on the uncorrected one, you get suspicious. If it's on both, it's probably real.
+REID: [intrigued] So the uncorrected image is the witness that can't be bribed.
+NADIA: [warmly] That is exactly how I'd put it. If a hot spot shows up on the corrected image but not on the uncorrected one, you get suspicious. If it's on both, it's probably real.
 MAYA: And the fix at the scanner?
 NADIA: Mostly protocol. Have the patient breathe gently during the CT, or do the CT at a breathing position that matches the PET average better. Newer systems also offer respiratory gating and motion correction. But the first line of defence is the technologist and the reader.
 [sting]
-MAYA: Okay, debate time. And Reid, this one's yours. The CT in a PET CT. Should it be low dose, just good enough for the attenuation map? Or full diagnostic quality, with contrast, so you get two exams in one?
-REID: I'll steelman both, and then I'll tell you where I land.
+MAYA: [energetic] Okay, debate time. And Reid, this one's yours. The CT in a PET CT. Should it be low dose, just good enough for the attenuation map? Or full diagnostic quality, with contrast, so you get two exams in one?
+REID: [confident] I'll steelman both, and then I'll tell you where I land.
 REID: Side one. Low dose. The CT is there to be a ruler. A ruler doesn't need to be pretty. The PET resolution is a few millimetres at best, so the attenuation map gets smoothed down to PET resolution anyway. Every extra milliamp-second you spend on a beautiful CT is radiation that doesn't improve the PET at all. And for patients who get scanned again and again, every three months during therapy, that adds up.
 ELI: And the noise math backs him up. CT noise goes with one over the square root of the milliamp-seconds. Cut the tube output to a quarter, the noise only doubles. Doubling the noise on a map that you're going to blur to PET resolution anyway? Barely matters for the correction.
-MAYA: Wait. A quarter of the dose, double the noise. Not four times the noise.
+MAYA: [jumping in] Wait. A quarter of the dose, double the noise? Not four times the noise?
 ELI: Square root. A quarter, noise times two. A ninth, noise times three. It's why the square root rule is one of the most useful things you'll ever memorize. Noise is cheap to accept and expensive to remove.
 REID: Side two. Diagnostic CT. Steelman: this patient is often going to get a contrast CT anyway, from the oncologist. If you do it on the PET CT, they get one visit instead of two, one set of images perfectly lined up, and the radiologist reads anatomy and metabolism together. Fewer scans overall, better correlation, and honestly, better patient experience.
 NADIA: And clinically there are things only a diagnostic CT shows well. Small liver lesions that aren't F D G avid. Subtle lung nodules too small for PET to see. A low dose CT can miss those.
-MAYA: But wait, doesn't the contrast mess up the attenuation map? You just told me the map is a model and the model hates surprises.
-ELI: Good, Maya. Yes. Iodine contrast is the same story as bone. High atomic number, extra photoelectric absorption at CT energies, so a dense bolus of contrast looks like bone and gets over-corrected. You can create a fake hot spot. In practice, with normal diluted contrast in the vessels and organs, the effect on SUV is usually small. A dense undiluted bolus, sitting in a vein when the CT fires, that's the danger.
+MAYA: [jumping in] But wait, doesn't the contrast mess up the attenuation map? You just told me the map is a model and the model hates surprises.
+ELI: [delighted] Good, Maya. Yes. Iodine contrast is the same story as bone. High atomic number, extra photoelectric absorption at CT energies, so a dense bolus of contrast looks like bone and gets over-corrected. You can create a fake hot spot. In practice, with normal diluted contrast in the vessels and organs, the effect on SUV is usually small. A dense undiluted bolus, sitting in a vein when the CT fires, that's the danger.
 NADIA: And metal is the extreme version. Hip replacements, dental work, ports. Streaks on the CT become wrong numbers in the map, and the PET can show a hot ring around the metal that isn't biology. Again, you check the uncorrected images.
-REID: So here's where I land. The question isn't low dose versus diagnostic. The question is: does this patient need a diagnostic CT today, from anyone? If yes, do it once, on the PET CT, and protocol it carefully. If no, keep it a ruler, keep it low dose. The mistake is a default. Either default.
+REID: [decisive] So here's where I land. The question isn't low dose versus diagnostic. The question is: does this patient need a diagnostic CT today, from anyone? If yes, do it once, on the PET CT, and protocol it carefully. If no, keep it a ruler, keep it low dose. The mistake is a default. Either default.
 MAYA: Okay, that's actually a very product-y answer. The protocol should follow the clinical question, not the scanner.
 REID: Which, by the way, is what you sell. Not the scanner. The ability to make that choice well for every patient.
-MAYA: I'm stealing that.
+MAYA: [laughs] I'm stealing that.
 [sting]
-MAYA: Lightning round. Things that break attenuation correction. Rapid fire. Eli, go.
+MAYA: [fast] Lightning round! Things that break attenuation correction. Rapid fire. Eli, go.
 ELI: Breathing. Frozen CT, breathing PET. Banana artifact, liver in the lung.
 NADIA: Metal. Fake hot rings. Check the uncorrected images.
 ELI: Dense contrast. Looks like bone, over-corrected, fake hot spot.
@@ -146,30 +146,30 @@ MAYA: And the cardiac version?
 NADIA: SPECT CT or PET CT of the heart, the heart and the map can be shifted by a centimetre, and you get a fake defect in the lateral wall. A good technologist checks the registration before the scan is read. Every time.
 MAYA: Okay. Here's the thread I want to pull. Every single one of those failures is a CT problem that shows up as a molecular imaging error.
 ELI: Yes. That's why it's one machine. The PET number is only as honest as the CT underneath it.
-REID: Okay. I concede the big question. It's one machine. Fusion isn't a feature. Fusion is the measurement.
-MAYA: Reid conceded! Mark the date! And that, everybody, is exactly why this show is called Fusion.
-REID: Don't get used to it. But I've got one more. If the CT is the ruler, what happens in PET MR? There's no CT in that machine.
-MAYA: Oh, good one.
+REID: [sighs] Okay. [reluctantly] I concede the big question. It's one machine. Fusion isn't a feature. Fusion is the measurement.
+MAYA: [laughing] Reid conceded! Mark the date! And that, everybody, is exactly why this show is called Fusion.
+REID: [dry] Don't get used to it. But I've got one more. If the CT is the ruler, what happens in PET MR? There's no CT in that machine.
+MAYA: [intrigued] Oh, good one.
 ELI: This is the best proof of the whole argument. MR doesn't measure attenuation at all. It measures signal from hydrogen protons, how they relax in a magnetic field. Electron density, which is what the photons care about, just isn't in the MR signal.
 NADIA: And cortical bone is the worst case. On standard MR sequences, bone is almost black. Same as air.
 ELI: So the early PET MR systems had to guess. They took a fast MR scan, split the body into a few classes, air, lung, fat, soft tissue, and painted in a textbook mu value for each class. Bone was often just treated as soft tissue.
 REID: So they knowingly put the wrong number in for bone.
 ELI: Knowingly, and it showed. One study from Zurich found that lesions in or next to bone came out with SUVs about eleven percent too low on average, and up to about thirty percent in the worst cases. Since then, vendors have added bone atlases, special ultra-short echo sequences that can see bone, and more recently deep learning that synthesizes a pseudo CT from the MR.
-MAYA: Wait. So the fix for PET MR is to fake a CT.
+MAYA: [incredulous] Wait. So the fix for PET MR is to fake a CT?
 ELI: In a sense, yes. The whole field spent years trying to invent a CT without a CT. Which tells you how much PET needs one.
 NADIA: Clinically, PET MR still shines for soft tissue: brain, pelvis, liver, paediatrics where you want to save dose. But when people ask me why quantitation was harder on PET MR, this is the answer.
-REID: Fine. I'm fully converted. It's one machine. Even when it's missing half of itself, it has to pretend that half exists.
+REID: [laughs] Fine. I'm fully converted. It's one machine. Even when it's missing half of itself, it has to pretend that half exists.
 [sting]
 MAYA: Now the part where I take this to a customer. Nadia, if I'm sitting with a chief nuclear medicine physician and they're comparing PET CT systems, what do I actually ask about attenuation correction? Without making it sound like a spec sheet.
 NADIA: Ask how they deal with breathing today. Do their technologists coach breathing on the CT? Do they use respiratory gating? How often do they see liver dome or lung base artifacts?
 NADIA: Ask if their readers routinely look at the uncorrected images, and how easy it is to pull them up on the reading station. If it's three clicks and a hunt, people stop doing it.
 ELI: Ask about metal artifact reduction on the CT side, because that flows straight into the PET map. And ask about extended field of view for the arms and for larger patients.
 REID: And ask about their SUV follow-ups. If they're comparing SUVs across visits to decide whether therapy is working, then consistency of the CT protocol matters as much as anything about the PET detector. Changing the CT protocol between visits can move the SUV.
-MAYA: That last one is huge. The CT protocol is part of the quantitation. Not a separate thing.
+MAYA: [emphatic] That last one is huge. The CT protocol is part of the quantitation. Not a separate thing.
 NADIA: That's the bridge. That's literally your job description.
-MAYA: Okay, I felt that.
+MAYA: [laughs] Okay, I felt that.
 [sting]
-MAYA: Sixty-second recap. Eli, clock's running.
+MAYA: [fast] Sixty-second recap. Eli, clock's running!
 ELI: One. A PET event needs both photons to escape, so attenuation depends on the full width of the patient along that line, not the depth of the tumour.
 NADIA: Two. SPECT is one photon, so there, depth matters. That's why the inferior wall in men and the anterior wall in women can look falsely dim on cardiac SPECT.
 ELI: Three. Water at five-eleven: mu about point one per centimetre, half-value layer about seven centimetres. Forty centimetres of belly, about two percent of pairs survive.
@@ -187,10 +187,10 @@ MAYA: Question two. A patient comes back after three months of chemo. The SUV in
 MAYA: The answers, and a drill on this, are waiting in your review deck at home.
 MAYA: Next time on Fusion: the two percent number shows up again. Eli, tell them.
 ELI: Twenty centimetres of water at CT energies lets through about two percent of the X-rays. Forty centimetres of patient lets through about two percent of the PET pairs. Same number. Is that a coincidence? In PET, everything is a coincidence.
-REID: That's terrible.
-ELI: Thank you.
+REID: [groans] That's terrible.
+ELI: [proudly] Thank you.
 MAYA: Next episode, dose. C T D I vol, D L P, S S D E, and why the dose number on the console is not the dose your patient got. Until then, I'm Maya.
 ELI: Eli.
 NADIA: Nadia.
-REID: And Reid. Argue with someone smart this week.
+REID: And Reid. [warmly] Argue with someone smart this week.
 [theme_out]
