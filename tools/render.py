@@ -6,7 +6,7 @@ import numpy as np, sherpa_onnx as so
 
 SR = 24000
 D = '/home/user/tts/kokoro-multi-lang-v1_0/'
-CAST = {'MAYA': (3, 1.10, 1.00), 'ELI': (16, 1.04, 1.05), 'NADIA': (21, 1.03, 1.00), 'REID': (26, 1.05, 1.05)}  # sid, speed, gain
+CAST = {'MAYA': (3, 1.10, 1.00), 'ELI': (16, 1.04, 1.05), 'NADIA': (21, 1.03, 1.00), 'REID': (26, 1.05, 1.05), 'SAM': (17, 1.03, 1.05)}  # sid, speed, gain
 rng = random.Random(7)
 t = np.arange(int(SR * 12)) / SR
 

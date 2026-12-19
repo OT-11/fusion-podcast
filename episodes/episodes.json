@@ -10,5 +10,20 @@
       "Samarin A et al. PET/MR imaging of bone lesions: implications for PET quantification from imperfect attenuation correction. Eur J Nucl Med Mol Imaging 2012 (doi 10.1007/s00259-012-2113-0)."
     ],
     "rev": 2
+  },
+  {
+    "n": 2,
+    "slug": "ep02",
+    "title": "2. The Number on the Console",
+    "date": "2026-12-20T00:30:00Z",
+    "summary": "A parent asks how much radiation her son just got, and the console number is wrong for him. The dose staircase (exposure, gray, sievert, effective dose), CTDIvol vs DLP, size-specific dose (SSDE), what a millisievert means for risk, and why PET dose works differently from CT dose. Hooks: gray is physics, sievert is biology; the console doses a plastic cylinder; small body, big multiplier; small, not zero.",
+    "sources": [
+      "AAPM Report 204: size-specific dose estimates (32 cm phantom factors 1.78 at 20 cm, 1.23 at 30 cm, 0.85 at 40 cm).",
+      "AAPM Report 96: DLP to effective dose coefficients (head 0.0021, chest 0.014, abdomen 0.015 mSv per mGy cm).",
+      "ICRP Publications 106/128: FDG effective dose coefficient about 0.019 mSv/MBq for adults.",
+      "ICRP Publication 103: nominal cancer risk about 5.5% per Sv; tissue weighting factors.",
+      "CNSC fact sheet: natural background in Canada about 1.8 mSv a year.",
+      "NPR, 15 Dec 2009: FDA investigation of brain perfusion CT overdoses (more than 300 patients at four hospitals, 3 to 8 times the expected dose)."
+    ]
   }
 ]

@@ -1,0 +1,234 @@
+# Fusion, Episode 2: The Number on the Console
+# Cast: MAYA host, ELI physicist, SAM clinician (male, replaces Nadia from ep 2), REID steelman
+# [slow] marks number lines: voiced slower and calmer. [beat n] adds silence.
+# Sources: AAPM Report 204 (SSDE factors, 32 cm phantom: 20 cm 1.78, 30 cm 1.23, 40 cm 0.85); AAPM Report 96 (k: head 0.0021, chest 0.014, abdomen 0.015 mSv per mGy cm);
+# ICRP 106/128 (FDG 0.019 mSv per MBq); CNSC fact sheet (Canada natural background about 1.8 mSv a year).
+
+[drone]
+SAM: [quietly] Children's hospital. Four in the afternoon. A seven year old boy just finished a CT of his belly. Appendix, probably.
+SAM: His mom is standing at the door of the control room. She's polite, but she's scared. And she asks the technologist one question.
+SAM: [hesitant] How much radiation did my son just get?
+[beat 0.8]
+SAM: The technologist looks at the console. There's a number right there. C T D I vol. Five milligray. And she starts to read it out.
+SAM: [slowly] And here's the thing. That number is not what her son received.
+[beat 0.6]
+SAM: It's not even close. For a kid that size, the real dose is closer to double.
+[beat 1.0]
+SAM: So what is that number on the console? And why is everybody reading it like it's about the patient?
+[sting]
+[theme]
+MAYA: [energetic] Welcome back to Fusion! I'm Maya. And yes, we have a new voice at the table. Sam, welcome.
+SAM: [warmly] Glad to be here. I spend my days between the CT suite and the nuclear medicine reading room, so I get to watch both sides make the same mistakes.
+MAYA: [laughs] Perfect. Eli's here.
+ELI: [chuckles] I promised Maya fewer numbers this week. I lied a little, but I'll go slowly.
+MAYA: And Reid.
+REID: [dry] I'm here to make sure nobody leaves with a number they don't understand.
+MAYA: Okay. Before we start, memory check. Last episode, four hooks. I'll ask, you answer in your head. Ready?
+MAYA: [slow] One. In PET CT, what is the CT really there for?
+[beat 3.0]
+ELI: The CT is the ruler PET uses to measure itself. The attenuation map.
+MAYA: [slow] Two. In PET, does it matter how deep the tumour is?
+[beat 3.0]
+ELI: No. Only the width of the patient along that line. Depth matters in SPECT, not PET.
+MAYA: [slow] Three. A one percent change in attenuation is how many Hounsfield units?
+[beat 3.0]
+ELI: Ten. One percent, ten H U.
+MAYA: [slow] And four. Cut the CT dose to a quarter. What happens to the noise?
+[beat 3.0]
+REID: It only doubles. Noise follows one over the square root of dose.
+MAYA: [laughs] Hold onto that last one, because today it comes back with a vengeance.
+MAYA: Today's big question. When someone says "the dose", what are they actually talking about? Because I think the honest answer is, at least five different things.
+REID: [jumping in] And most people in the room couldn't tell you which one they mean.
+ELI: Which is why we're going to build them like a staircase. One step at a time. No skipping.
+[sting]
+MAYA: Segment one. The staircase. Eli, start at the bottom.
+ELI: [excited] Okay. I want everyone to picture rain. Rain is our radiation.
+ELI: Step one is exposure. Exposure is how hard it's raining. You measure it in the air, before it ever touches a person. How much the X-rays ionize the air.
+MAYA: So, a rain gauge on the roof.
+ELI: Exactly. A rain gauge. It tells you about the storm, not about anyone standing in it.
+ELI: Step two. Absorbed dose. Now someone walks outside. How wet do they get? Absorbed dose is how much energy actually gets deposited in tissue, per kilogram.
+ELI: [slow] The unit is the gray. One gray is one joule of energy in one kilogram of tissue.
+[beat 1.2]
+ELI: [slow] And in medical imaging we live in milligray. Thousandths of a gray.
+SAM: So absorbed dose is pure physics. Energy in, per kilo. It doesn't care what kind of radiation it was.
+ELI: Right. Which brings us to step three. Equivalent dose. Some rain is drizzle. Some rain is hail. Same amount of water, very different damage.
+REID: And X-rays are drizzle?
+ELI: [laughs] X-rays, gamma rays, the photons in PET, the positrons and electrons. All drizzle. They get a weighting factor of one. Alpha particles are hail. Weighting factor of twenty.
+ELI: [slow] Equivalent dose equals absorbed dose, times that weighting factor. And the unit changes. Now it's the sievert.
+[beat 1.0]
+MAYA: [realizing] Wait. So for everything in CT and PET, the weighting factor is one. So one milligray becomes... one millisievert?
+ELI: [delighted] For equivalent dose, yes. Same number, different unit. Here's the hook. Gray is physics. Sievert is biology.
+MAYA: Gray is physics. Sievert is biology. Okay, that I can remember.
+SAM: And file away the hail, because it comes back. Some of the newest cancer therapies use alpha emitters on purpose. Actinium two twenty five. That's a future episode, and that weighting factor of twenty is the whole point.
+ELI: Step four, the top of the stairs. Effective dose. Also in sieverts. And this is the one everybody quotes and almost nobody understands.
+ELI: Different organs have different sensitivity to radiation. Bone marrow, colon, lung, breast, stomach are more sensitive. Skin, bone surface, less so. So effective dose takes the dose to each organ, weights it by how sensitive that organ is, and adds it all up into one number.
+REID: So it's a risk score.
+ELI: [serious] It's a risk score for a standard, average person. A reference human. That's the fine print. It was designed to compare exposures across a population, not to tell you the risk for this particular seven year old.
+REID: [skeptical] That's a big piece of fine print.
+ELI: It's the biggest. Hook number two. Effective dose is a population ruler, not a personal dosimeter.
+MAYA: Okay. Let me say the whole staircase back. Exposure, how hard it's raining. Absorbed dose, in gray, how wet you got. Equivalent dose, in sievert, drizzle versus hail. Effective dose, in sievert, the weighted whole body risk score for an average person.
+ELI: [warmly] Perfect. That's the foundation. Everything else today sits on it.
+[sting]
+MAYA: Segment two. The number on the console. Sam, back to that mom. What is C T D I vol?
+SAM: C T D I vol is the CT dose index, volume. And the key word is index. It's a measurement of what the scanner put out, not what the patient absorbed.
+ELI: Here's how it's made. You take a plastic cylinder. Acrylic. Two sizes. A sixteen centimetre one stands in for a head. A thirty two centimetre one stands in for an adult body.
+ELI: You put a dose probe in the middle and around the edge, you scan it, and you get an average dose in that plastic. Then you adjust for pitch, how fast the table moves.
+ELI: [slow] So C T D I vol is the average dose, in milligray, inside a plastic cylinder.
+[beat 1.2]
+REID: [incredulous] Wait. So the number on the console is the dose to a plastic cylinder?
+ELI: [laughs] The dose to a plastic cylinder that the patient is not. That's the hook. The console doses a plastic cylinder, not your patient.
+MAYA: Then why is it on the console at all?
+ELI: Because it's a fantastic way to describe the scanner's output. It's standardized. You can compare protocols, compare scanners, compare hospitals. It just isn't the patient's dose.
+SAM: And Maya, you've seen the paint picture in your hub. Think of C T D I vol as the thickness of the coat of paint. How heavily the scanner is painting each slice.
+MAYA: And then D L P?
+ELI: D L P is the dose length product. Take that coat thickness, and multiply by how long a stretch you painted.
+ELI: [slow] D L P equals C T D I vol, times the scan length. Units, milligray centimetres.
+[beat 1.0]
+SAM: So C T D I vol is how thick the paint is. D L P is how much paint you bought.
+MAYA: [laughs] And if I scan twice as much of the patient, same settings...
+ELI: The coat is just as thick. C T D I vol stays the same. But you bought twice the paint. D L P doubles.
+REID: And this is where people trip. They see the C T D I vol didn't change between two protocols and assume the dose didn't change, but one of them scanned from the neck to the knees.
+SAM: Every week. Every single week.
+[sting]
+MAYA: Okay. Pause and answer. Five seconds. Don't look anything up.
+MAYA: [slow] A technologist extends a chest scan to also cover the abdomen. Same settings otherwise. Which number goes up, C T D I vol or D L P?
+[beat 5.0]
+ELI: D L P goes up. C T D I vol stays put. Same coat thickness, more wall.
+MAYA: [slow] Second one. They double the milliamp seconds instead. What happens to both?
+[beat 5.0]
+ELI: Both double. Dose follows tube current times time in a straight line. Double the milliamp seconds, double the C T D I vol, and double the D L P.
+REID: And the noise?
+ELI: [laughs] Your favourite rule. Double the dose, noise drops by the square root of two. About thirty percent less noise for twice the dose.
+MAYA: [emphatic] That's the trade every CT protocol makes. Dose goes up in a straight line. Image quality only improves with the square root.
+[sting]
+MAYA: Segment three. Back to the seven year old. Sam, why is his real dose almost double the console number?
+SAM: Because he's small. And here's the counterintuitive part. Same scanner settings, a smaller patient gets a higher dose.
+REID: [skeptical] That feels backwards. Less body, less dose?
+ELI: Think back to episode one. Attenuation. In a big patient, the outer layers soak up a lot of the beam before it reaches the middle. In a small patient, there's less tissue shielding itself. The beam reaches everything at closer to full strength.
+ELI: Same beam, smaller target, more energy per kilogram everywhere.
+MAYA: [realizing] It's like the same garden hose. You spray a small plant and it gets drenched. You spray a big hedge and the inside stays dry.
+ELI: [delighted] That's better than mine.
+SAM: So the American Association of Physicists in Medicine published a fix, Report two oh four. It's called the size specific dose estimate. S S D E.
+ELI: You measure how wide the patient actually is, and you multiply the C T D I vol by a correction factor. I'm going to give you only three numbers, and we'll go slowly. All three are for the thirty two centimetre body phantom.
+ELI: [slow] A small patient, twenty centimetres across. Multiply by about one point eight.
+[beat 1.5]
+ELI: [slow] An average adult, thirty centimetres. About one point two.
+[beat 1.5]
+ELI: [slow] A large adult, forty centimetres. About point eight five. Less than one.
+[beat 1.5]
+ELI: One honest caveat. Some scanners report children against the small sixteen centimetre phantom instead. Then the multiplier is different. So always check which phantom the console used before you correct anything.
+MAYA: So the small patient is getting almost double the console number. And the big adult is actually getting a bit less than the console says.
+ELI: Exactly. The console number is only roughly right for one size of person.
+SAM: And here's how I remember it. Small body, big multiplier.
+REID: Small body, big multiplier. Okay, that's sticky.
+SAM: [serious] And for kids it matters twice over. Their tissue is more sensitive to radiation, and they have more years ahead for any effect to show up. So the smaller the patient, the more it matters that we use the right number.
+MAYA: So for our mom, the honest answer is the S S D E, not the C T D I vol.
+SAM: For her son's actual absorbed dose, yes. And honestly, the most useful thing to tell her is a comparison. Which is where effective dose comes back in.
+[sting]
+MAYA: Segment four. Getting to millisieverts. Eli, how do you go from the scanner numbers to effective dose?
+ELI: There's a shortcut that every physicist carries around. Take the D L P, and multiply by a conversion factor that depends on the body region.
+ELI: [slow] For a chest or abdomen in an adult, the factor is about point zero one five.
+[beat 1.5]
+ELI: [slow] For a head, about point zero zero two. Much smaller, because the brain is less sensitive than the organs in your trunk.
+[beat 1.5]
+MAYA: Can you do one out loud? Slowly?
+ELI: [slow] Sure. An adult abdomen scan with a D L P of five hundred. Five hundred, times point zero one five.
+[beat 2.0]
+ELI: [slow] That's seven and a half millisieverts.
+[beat 1.0]
+SAM: Now give her the comparison.
+ELI: [slow] Natural background radiation in Canada, from the ground, the air, radon, space, is about one point eight millisieverts a year.
+[beat 1.5]
+MAYA: So that abdomen CT is roughly four years of natural background.
+ELI: Roughly, yes. And that's the kind of sentence a parent can actually hold onto.
+REID: [jumping in] But hold on. You just told me effective dose is a population ruler. And now we're using it to talk to one mom about one kid.
+ELI: [laughs] Guilty. And that's exactly our debate.
+[sting]
+MAYA: Debate time. Should we be telling individual patients their effective dose? Reid, steelman both sides.
+REID: [confident] Side one. Yes, tell them. Patients have a right to know, and effective dose is the only number that lets you compare a CT to a flight, a chest X-ray, or a year of living in Halifax. Milligray means nothing to a parent. Millisieverts with a comparison means something. Refusing to give a number feels like hiding something, and that destroys trust faster than any number could.
+REID: Side two. No, don't. Effective dose was built for a reference adult. It ignores the patient's size, age and sex. Hand a mom a single number with two decimal places and she'll treat it as a precise personal risk. It isn't. You can easily be off by a factor of two for a child. And anxious patients sometimes refuse a scan they genuinely need.
+SAM: And clinically, the thing that actually hurts kids is not a well justified CT. It's a missed appendix that ruptures.
+REID: So here's where I land. Give patients a comparison, not a decimal. "About the same as a year or two of natural background" is honest. "Six point eight three millisieverts" pretends to a precision that doesn't exist. And for tracking the actual patient over time, use the size corrected number, S S D E, and keep effective dose for comparing protocols and populations.
+MAYA: [emphatic] I love that. A comparison, not a decimal.
+REID: [dry] Write it down. I don't say nice things often.
+[sting]
+MAYA: Before we fuse anything, I want the question every patient is really asking. What does a millisievert actually mean? Is it dangerous?
+SAM: [serious] There are two completely different kinds of harm, and mixing them up causes most of the confusion.
+ELI: Kind one. Tissue reactions. The old name was deterministic effects. Skin reddening, hair loss, cataracts. These have a threshold. Below it, nothing happens. Above it, the damage is certain, and it gets worse with more dose.
+ELI: [slow] And the thresholds are high. Measured in gray, not milligray. Around two gray to the skin before you see reddening.
+[beat 1.0]
+MAYA: So a normal CT is nowhere near that.
+ELI: A normal CT gives the skin tens to hundreds of times less than that.
+SAM: [slowly] Unless something goes wrong. In two thousand nine, the F D A investigated brain perfusion CT scans at several hospitals, including Cedars Sinai in Los Angeles. More than three hundred patients across four hospitals got three to eight times the expected dose. Some of them lost their hair in a band around the head.
+REID: [stunned] From a diagnostic scan.
+SAM: From a diagnostic scan. Perfusion scans the same slab of brain over and over, so the dose piles up in one place. And nobody caught the settings until patients started noticing their hair.
+MAYA: Which is exactly why dose tracking and alerts became a big deal.
+SAM: It changed the industry. Dose check alerts on the console, dose reports, monitoring software. A lot of what we'll talk about in the customer segment traces back to that.
+ELI: Kind two. Stochastic effects. Mainly cancer, years later. Here there's no certainty. Dose changes the probability, not the severity. A bigger dose is a bigger lottery ticket, not a worse cancer.
+REID: And how big is the ticket at CT doses?
+ELI: [serious] Honest answer, we don't know precisely. At these low doses the extra risk is too small to measure directly in studies. So radiation protection uses a model, the linear no threshold model. It assumes risk goes up in a straight line with dose, all the way down to zero, with no safe threshold.
+REID: [skeptical] Let me steelman the critics for ten seconds. Nobody has ever proven harm at a few millisieverts. Background radiation varies more than that between cities, and people in high background places don't obviously get more cancer. Some scientists think the straight line overstates low dose risk.
+ELI: That's a fair point, and it's a live scientific argument. Here's why the model is still used. It's cautious. If you're going to be wrong in radiation protection, you'd rather be wrong on the safe side. So treat the numbers it gives as a prudent upper estimate, not a measured fact.
+ELI: [slow] The rough figure regulators use is about five percent extra lifetime cancer risk per sievert. So ten millisieverts works out to roughly one in two thousand.
+[beat 1.5]
+SAM: [slow] And for scale, about two in five Canadians will be diagnosed with cancer at some point in their lives anyway.
+[beat 1.0]
+MAYA: So one in two thousand, on top of a baseline of about two in five.
+SAM: Small. Not zero. Which is the whole philosophy in one line. Every scan should be justified, and every dose should be as low as reasonably achievable. People call it ALARA.
+REID: Small, not zero. Justify it, then minimize it.
+ELI: [warmly] That's the hook. Small, not zero.
+[sting]
+MAYA: Segment five. Now the fusion part. Sam, what changes when the patient is getting a PET CT instead of just a CT?
+SAM: Two sources of dose instead of one. The CT part, which we've been talking about. And the tracer itself. And the tracer works completely differently.
+ELI: Here's the aha. With CT, the dose stops the instant the beam turns off. The X-rays are gone. With PET, the dose source is inside the patient. It keeps going after they leave the scanner. It fades on the tracer's own clock.
+MAYA: [slow] So, CT dose stops when the beam stops. PET dose leaves on the tracer's schedule.
+ELI: Exactly that. And for F D G, fluorine eighteen, the half life is about a hundred and ten minutes. Plus the body clears some of it into the urine.
+SAM: Which is why we tell patients to drink water and empty their bladder often after the scan. The bladder wall is one of the organs that gets the most dose, because the tracer sits in there. Every void takes some of the source out of the body.
+MAYA: [surprised] So peeing is radiation protection.
+SAM: [laughs] Honestly, yes. It's one of the most effective dose reduction tools in nuclear medicine, and it's free.
+ELI: Now the one number for this segment, and we'll go slowly. For F D G, the published dose coefficient for an adult is about point zero one nine millisieverts per megabecquerel injected.
+ELI: [slow] A classic adult dose of three hundred and seventy megabecquerels, times point zero one nine.
+[beat 2.0]
+ELI: [slow] About seven millisieverts. From the tracer alone.
+[beat 1.0]
+MAYA: Wait. So the PET tracer is about the same as that abdomen CT we just calculated.
+ELI: Same ballpark. And then the CT part of the PET CT gets added on top.
+SAM: And newer digital PET scanners are more sensitive, so many sites now inject less than that classic number. Better detectors mean fewer becquerels needed for the same picture.
+REID: Okay, so here's the PM question. Which part can you actually turn down?
+SAM: Both, but differently. The tracer dose comes down with detector sensitivity and longer scan times. The CT dose comes down with protocol. And remember episode one?
+MAYA: [realizing] The CT is the ruler! If it's only there for attenuation correction, it can be low dose.
+ELI: [delighted] And the square root rule says a quarter of the dose only doubles the noise, which the PET barely notices. Everything connects.
+MAYA: [emphatic] Okay, that's the bridge. The CT protocol is a dose dial and a quantitation dial at the same time. Turn it down too far and the ruler gets fuzzy. Leave it high and you're paying dose for image quality the PET doesn't need.
+SAM: And in oncology, these patients come back every few months. So those choices add up over years.
+[sting]
+MAYA: Customer segment. I'm in front of a CT lead and a radiation safety officer. What do I actually ask about dose, without sounding like a brochure?
+SAM: Ask how they track dose today. Is it automatic, from the scanner's structured dose report, into a dose monitoring system? Or is someone copying numbers by hand?
+REID: Ask whether they report C T D I vol only, or size corrected S S D E. Especially if they scan children. If a vendor talks pediatric dose and only shows C T D I vol, that's a gap you can name.
+ELI: Ask how their protocols compare to diagnostic reference levels. Those are benchmarks for typical doses for each exam. Not limits. Just a flag that says, if you're way above the norm, find out why.
+SAM: And for PET CT, ask what the CT part is for, protocol by protocol. Attenuation only? Or full diagnostic? Because that one question usually reveals the biggest dose saving in the department.
+MAYA: [laughs] That's the episode one callback paying rent.
+[sting]
+MAYA: Sixty second recap. Slow and sticky. Eli, go.
+ELI: [slow] One. The staircase. Exposure is how hard it's raining. Absorbed dose, in gray, is how wet you got.
+SAM: [slow] Two. Equivalent dose, in sievert, is drizzle versus hail. For CT and PET, the factor is one. Gray is physics, sievert is biology.
+ELI: [slow] Three. Effective dose is a population ruler, not a personal dosimeter.
+REID: [slow] Four. The console doses a plastic cylinder, not your patient. C T D I vol is the paint thickness. D L P is the paint you bought.
+SAM: [slow] Five. Small body, big multiplier. A twenty centimetre patient gets about one point eight times the console number.
+ELI: [slow] Six. D L P times about point zero one five gives millisieverts for a body scan. Canada's natural background is about one point eight a year.
+MAYA: [slow] Seven. CT dose stops when the beam stops. PET dose leaves on the tracer's schedule. And drinking water is dose reduction.
+REID: [slow] And eight. Give patients a comparison, not a decimal.
+[sting]
+MAYA: Two questions for the drive. Think, don't look.
+MAYA: [slow] Question one. Two patients get the same chest CT protocol. One is a slim teenager, one is a large adult. The console shows the same C T D I vol for both. Who actually absorbed more dose, and roughly by how much?
+[beat 4.0]
+MAYA: [slow] Question two. A PET CT patient asks how to lower their radiation dose after the scan. What's the one thing they can do themselves, and why does it work for PET but not for CT?
+[beat 4.0]
+MAYA: Answers and drills are waiting in your review deck.
+MAYA: Next time on Fusion. Two A M. Stroke code. The clock is ticking, and the scanner has to answer one question: how much of this brain can still be saved? Perfusion, core, penumbra, and why a perfusion map is secretly the same maths as a PET scan.
+REID: [dry] Another episode where Eli gets to say "everything connects".
+ELI: [laughing] Because it does!
+MAYA: Until then, I'm Maya.
+ELI: Eli.
+SAM: Sam.
+REID: And Reid. [warmly] Know which dose you mean.
+[theme_out]
