@@ -15,7 +15,7 @@
     "n": 2,
     "slug": "ep02",
     "title": "2. The Number on the Console",
-    "date": "2026-12-20T00:30:00Z",
+    "date": "2026-12-19T23:40:45Z",
     "summary": "A parent asks how much radiation her son just got, and the console number is wrong for him. The dose staircase (exposure, gray, sievert, effective dose), CTDIvol vs DLP, size-specific dose (SSDE), what a millisievert means for risk, and why PET dose works differently from CT dose. Hooks: gray is physics, sievert is biology; the console doses a plastic cylinder; small body, big multiplier; small, not zero.",
     "sources": [
       "AAPM Report 204: size-specific dose estimates (32 cm phantom factors 1.78 at 20 cm, 1.23 at 30 cm, 0.85 at 40 cm).",
