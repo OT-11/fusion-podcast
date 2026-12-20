@@ -13,6 +13,44 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>3. 2 AM Stroke Code</title>
+      <description>The perfusion map says 90 mL of dead brain; the MRI two days later says 12. Time is brain and why (2% of the weight, 20% of the oxygen), core vs penumbra (neurons go silent before they die: 50, 20, 10), the tissue window and collaterals, CBV, MTT, CBF and Tmax, the DEFUSE 3 mismatch rules, the ghost core, a steelman fight over whether perfusion still matters after the large-core trials, perfusion dose and the 2009 overdoses, and the bridge: CT perfusion and dynamic PET are the same tracer-kinetic maths. Hooks: T max is lateness, CBF is starvation; measure the core with flow, the risk with time; perfusion photographs the fire risk, not the ashes; from gatekeeper to GPS.
+
+Sources:
+Saver, Stroke 2006: Time is brain, quantified (about 1.9 million neurons lost per minute).
+Astrup, Siesjo and Symon, Stroke 1981: thresholds in cerebral ischemia, the ischemic penumbra.
+Albers et al., NEJM 2018 (DEFUSE 3): 6-16 h, core under 70 mL, mismatch ratio 1.8 or more, mismatch volume 15 mL or more; core rCBF under 30%, Tmax over 6 s.
+Nogueira et al., NEJM 2018 (DAWN): 6-24 h, clinical-core mismatch.
+Sarraj et al., NEJM 2023 (SELECT2); Huo et al., NEJM 2023 (ANGEL-ASPECT); Costalat et al., Lancet 2024 (LASTE): thrombectomy benefit in large cores.
+Olthuis et al., Lancet 2023 (MR CLEAN-LATE): 6-24 h, selection by CTA collaterals.
+Goyal et al. (ESCAPE-MeVO) and Psychogios et al. (DISTAL), NEJM 2025: no benefit of thrombectomy for medium and distal vessel occlusions.
+Ghost infarct core case report, PMC7646387 (predicted core about 202 mL, final infarct about 3 mL).
+FDA 2009-2010 notices; Scientific American, Oct 2009: 206 Cedars-Sinai brain perfusion patients at up to about eight times the intended dose.
+AAPM dose check guidelines: brain perfusion notification value 600 mGy CTDIvol; FDA-suggested alert value 1000 mGy.
+Kety and Schmidt, 1945: nitrous oxide method for cerebral blood flow.</description>
+      <itunes:summary>The perfusion map says 90 mL of dead brain; the MRI two days later says 12. Time is brain and why (2% of the weight, 20% of the oxygen), core vs penumbra (neurons go silent before they die: 50, 20, 10), the tissue window and collaterals, CBV, MTT, CBF and Tmax, the DEFUSE 3 mismatch rules, the ghost core, a steelman fight over whether perfusion still matters after the large-core trials, perfusion dose and the 2009 overdoses, and the bridge: CT perfusion and dynamic PET are the same tracer-kinetic maths. Hooks: T max is lateness, CBF is starvation; measure the core with flow, the risk with time; perfusion photographs the fire risk, not the ashes; from gatekeeper to GPS.
+
+Sources:
+Saver, Stroke 2006: Time is brain, quantified (about 1.9 million neurons lost per minute).
+Astrup, Siesjo and Symon, Stroke 1981: thresholds in cerebral ischemia, the ischemic penumbra.
+Albers et al., NEJM 2018 (DEFUSE 3): 6-16 h, core under 70 mL, mismatch ratio 1.8 or more, mismatch volume 15 mL or more; core rCBF under 30%, Tmax over 6 s.
+Nogueira et al., NEJM 2018 (DAWN): 6-24 h, clinical-core mismatch.
+Sarraj et al., NEJM 2023 (SELECT2); Huo et al., NEJM 2023 (ANGEL-ASPECT); Costalat et al., Lancet 2024 (LASTE): thrombectomy benefit in large cores.
+Olthuis et al., Lancet 2023 (MR CLEAN-LATE): 6-24 h, selection by CTA collaterals.
+Goyal et al. (ESCAPE-MeVO) and Psychogios et al. (DISTAL), NEJM 2025: no benefit of thrombectomy for medium and distal vessel occlusions.
+Ghost infarct core case report, PMC7646387 (predicted core about 202 mL, final infarct about 3 mL).
+FDA 2009-2010 notices; Scientific American, Oct 2009: 206 Cedars-Sinai brain perfusion patients at up to about eight times the intended dose.
+AAPM dose check guidelines: brain perfusion notification value 600 mGy CTDIvol; FDA-suggested alert value 1000 mGy.
+Kety and Schmidt, 1945: nitrous oxide method for cerebral blood flow.</itunes:summary>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">fusion-ep03-1</guid>
+      <pubDate>Sun, 20 Dec 2026 19:59:45 +0000</pubDate>
+      <enclosure url="https://ot-11.github.io/fusion-podcast/episodes/ep03.mp3" length="18816985" type="audio/mpeg"/>
+      <itunes:duration>00:26:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2. The Number on the Console</title>
       <description>A parent asks how much radiation her son just got, and the console number is wrong for him. The dose staircase (exposure, gray, sievert, effective dose), CTDIvol vs DLP, size-specific dose (SSDE), what a millisievert means for risk, and why PET dose works differently from CT dose. Hooks: gray is physics, sievert is biology; the console doses a plastic cylinder; small body, big multiplier; small, not zero.
 

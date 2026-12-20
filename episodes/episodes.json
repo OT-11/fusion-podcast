@@ -1,29 +1,49 @@
 [
-  {
-    "n": 1,
-    "slug": "ep01",
-    "title": "1. The Liver That Moved Into the Lung",
-    "date": "2026-12-17T02:50:00Z",
-    "summary": "A hot spot in the lung that the CT can't find. Why PET needs a CT at all, why depth doesn't matter in PET but does in SPECT, how Hounsfield units become 511 keV attenuation, the breathing-mismatch trap, low-dose vs diagnostic CT, and why PET/MR had to fake a CT. Topics: attenuation correction, HU arithmetic, 1/root-dose noise, SUV.",
-    "sources": [
-      "Osman MM et al. Clinically significant inaccurate localization of lesions with PET/CT: frequency in 300 patients. J Nucl Med 2003;44(2):240-243.",
-      "Samarin A et al. PET/MR imaging of bone lesions: implications for PET quantification from imperfect attenuation correction. Eur J Nucl Med Mol Imaging 2012 (doi 10.1007/s00259-012-2113-0)."
-    ],
-    "rev": 2
-  },
-  {
-    "n": 2,
-    "slug": "ep02",
-    "title": "2. The Number on the Console",
-    "date": "2026-12-19T23:40:45Z",
-    "summary": "A parent asks how much radiation her son just got, and the console number is wrong for him. The dose staircase (exposure, gray, sievert, effective dose), CTDIvol vs DLP, size-specific dose (SSDE), what a millisievert means for risk, and why PET dose works differently from CT dose. Hooks: gray is physics, sievert is biology; the console doses a plastic cylinder; small body, big multiplier; small, not zero.",
-    "sources": [
-      "AAPM Report 204: size-specific dose estimates (32 cm phantom factors 1.78 at 20 cm, 1.23 at 30 cm, 0.85 at 40 cm).",
-      "AAPM Report 96: DLP to effective dose coefficients (head 0.0021, chest 0.014, abdomen 0.015 mSv per mGy cm).",
-      "ICRP Publications 106/128: FDG effective dose coefficient about 0.019 mSv/MBq for adults.",
-      "ICRP Publication 103: nominal cancer risk about 5.5% per Sv; tissue weighting factors.",
-      "CNSC fact sheet: natural background in Canada about 1.8 mSv a year.",
-      "NPR, 15 Dec 2009: FDA investigation of brain perfusion CT overdoses (more than 300 patients at four hospitals, 3 to 8 times the expected dose)."
-    ]
-  }
+ {
+  "n": 1,
+  "slug": "ep01",
+  "title": "1. The Liver That Moved Into the Lung",
+  "date": "2026-12-17T02:50:00Z",
+  "summary": "A hot spot in the lung that the CT can't find. Why PET needs a CT at all, why depth doesn't matter in PET but does in SPECT, how Hounsfield units become 511 keV attenuation, the breathing-mismatch trap, low-dose vs diagnostic CT, and why PET/MR had to fake a CT. Topics: attenuation correction, HU arithmetic, 1/root-dose noise, SUV.",
+  "sources": [
+   "Osman MM et al. Clinically significant inaccurate localization of lesions with PET/CT: frequency in 300 patients. J Nucl Med 2003;44(2):240-243.",
+   "Samarin A et al. PET/MR imaging of bone lesions: implications for PET quantification from imperfect attenuation correction. Eur J Nucl Med Mol Imaging 2012 (doi 10.1007/s00259-012-2113-0)."
+  ],
+  "rev": 2
+ },
+ {
+  "n": 2,
+  "slug": "ep02",
+  "title": "2. The Number on the Console",
+  "date": "2026-12-19T23:40:45Z",
+  "summary": "A parent asks how much radiation her son just got, and the console number is wrong for him. The dose staircase (exposure, gray, sievert, effective dose), CTDIvol vs DLP, size-specific dose (SSDE), what a millisievert means for risk, and why PET dose works differently from CT dose. Hooks: gray is physics, sievert is biology; the console doses a plastic cylinder; small body, big multiplier; small, not zero.",
+  "sources": [
+   "AAPM Report 204: size-specific dose estimates (32 cm phantom factors 1.78 at 20 cm, 1.23 at 30 cm, 0.85 at 40 cm).",
+   "AAPM Report 96: DLP to effective dose coefficients (head 0.0021, chest 0.014, abdomen 0.015 mSv per mGy cm).",
+   "ICRP Publications 106/128: FDG effective dose coefficient about 0.019 mSv/MBq for adults.",
+   "ICRP Publication 103: nominal cancer risk about 5.5% per Sv; tissue weighting factors.",
+   "CNSC fact sheet: natural background in Canada about 1.8 mSv a year.",
+   "NPR, 15 Dec 2009: FDA investigation of brain perfusion CT overdoses (more than 300 patients at four hospitals, 3 to 8 times the expected dose)."
+  ]
+ },
+ {
+  "n": 3,
+  "slug": "ep03",
+  "title": "3. 2 AM Stroke Code",
+  "date": "2026-12-20T19:59:45Z",
+  "summary": "The perfusion map says 90 mL of dead brain; the MRI two days later says 12. Time is brain and why (2% of the weight, 20% of the oxygen), core vs penumbra (neurons go silent before they die: 50, 20, 10), the tissue window and collaterals, CBV, MTT, CBF and Tmax, the DEFUSE 3 mismatch rules, the ghost core, a steelman fight over whether perfusion still matters after the large-core trials, perfusion dose and the 2009 overdoses, and the bridge: CT perfusion and dynamic PET are the same tracer-kinetic maths. Hooks: T max is lateness, CBF is starvation; measure the core with flow, the risk with time; perfusion photographs the fire risk, not the ashes; from gatekeeper to GPS.",
+  "sources": [
+   "Saver, Stroke 2006: Time is brain, quantified (about 1.9 million neurons lost per minute).",
+   "Astrup, Siesjo and Symon, Stroke 1981: thresholds in cerebral ischemia, the ischemic penumbra.",
+   "Albers et al., NEJM 2018 (DEFUSE 3): 6-16 h, core under 70 mL, mismatch ratio 1.8 or more, mismatch volume 15 mL or more; core rCBF under 30%, Tmax over 6 s.",
+   "Nogueira et al., NEJM 2018 (DAWN): 6-24 h, clinical-core mismatch.",
+   "Sarraj et al., NEJM 2023 (SELECT2); Huo et al., NEJM 2023 (ANGEL-ASPECT); Costalat et al., Lancet 2024 (LASTE): thrombectomy benefit in large cores.",
+   "Olthuis et al., Lancet 2023 (MR CLEAN-LATE): 6-24 h, selection by CTA collaterals.",
+   "Goyal et al. (ESCAPE-MeVO) and Psychogios et al. (DISTAL), NEJM 2025: no benefit of thrombectomy for medium and distal vessel occlusions.",
+   "Ghost infarct core case report, PMC7646387 (predicted core about 202 mL, final infarct about 3 mL).",
+   "FDA 2009-2010 notices; Scientific American, Oct 2009: 206 Cedars-Sinai brain perfusion patients at up to about eight times the intended dose.",
+   "AAPM dose check guidelines: brain perfusion notification value 600 mGy CTDIvol; FDA-suggested alert value 1000 mGy.",
+   "Kety and Schmidt, 1945: nitrous oxide method for cerebral blood flow."
+  ]
+ }
 ]
