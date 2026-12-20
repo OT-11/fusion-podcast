@@ -1,0 +1,298 @@
+# Fusion, Episode 3: 2 AM Stroke Code
+# Cast: MAYA host, ELI physicist, SAM clinician, REID steelman
+# [slow] marks number lines: voiced slower and calmer. [beat n] adds silence.
+# Sources: Saver, Stroke 2006 (1.9 million neurons per minute); Astrup et al., Stroke 1981 (ischemic penumbra, flow thresholds);
+# Albers et al., NEJM 2018 DEFUSE 3 (6-16 h, core under 70 mL, ratio 1.8, mismatch 15 mL, core rCBF under 30%, Tmax over 6 s); Nogueira et al., NEJM 2018 DAWN;
+# Sarraj et al., NEJM 2023 SELECT2; Huo et al., NEJM 2023 ANGEL-ASPECT; Costalat et al., Lancet 2024 LASTE; Olthuis et al., Lancet 2023 MR CLEAN-LATE (CTA collateral selection, 6-24 h);
+# Goyal et al. ESCAPE-MeVO and Psychogios et al. DISTAL, NEJM 2025 (no benefit for medium and distal occlusions); ghost infarct core case, PMC7646387;
+# FDA 2009-2010 notices on CT brain perfusion overexposure (Cedars-Sinai, 206 patients, about eight times the intended dose); AAPM dose check guidelines (brain perfusion notification 600 mGy CTDIvol; FDA suggested alert 1000 mGy);
+# Kety and Schmidt 1945 (nitrous oxide method for cerebral blood flow); O-15 half-life about 2 minutes.
+
+[drone]
+SAM: [quietly] Two oh seven A M. My phone lights up on the nightstand. Code stroke.
+SAM: Sixty eight year old woman. Her husband heard her drop a coffee cup at midnight. When he got to her, she couldn't find her words. Her right arm was just hanging there.
+SAM: By two fifteen she's on the CT table. Plain scan. Angiogram. Perfusion. Four minutes, start to finish.
+SAM: [slowly] And then the software paints the map. A big red blob over the left side of her brain. Under it, a number.
+[beat 0.8]
+SAM: [serious] Ninety millilitres of dead brain.
+[beat 1.0]
+SAM: The neurologist on the phone says, that's a lot of core. Is it worth going in? The interventionalist says, I'm going in.
+SAM: Forty minutes later, the clot is out. Blood is flowing again.
+SAM: [slowly] And two days later, the MRI shows how much of her brain actually died.
+[beat 1.0]
+SAM: Twelve millilitres.
+[beat 1.2]
+SAM: [quietly] The map said ninety. The truth was twelve. If we had believed the map, she might never have talked to her husband again.
+SAM: So what did the map get wrong? And how much should you trust a picture that's trying to see the future?
+[sting]
+[theme]
+MAYA: [energetic] Welcome back to Fusion! I'm Maya. And Sam, that is not a gentle way to start a Sunday.
+SAM: [warmly] Stroke is never gentle. That's kind of the point.
+MAYA: Eli's here.
+ELI: [excited] And today I get to show you that a stroke scan and a PET scan are secretly the same equation. I've been waiting three episodes for this.
+MAYA: [laughs] And Reid.
+REID: [dry] I'm here to ask whether we need the colourful map at all. Spoiler. It's a real question.
+MAYA: Memory check first. Last episode, the dose episode. Four questions. Answer in your head.
+MAYA: [slow] One. What's the difference between gray and sievert?
+[beat 3.0]
+ELI: Gray is physics. Energy per kilo. Sievert is biology. What that energy is likely to do.
+MAYA: [slow] Two. The C T D I vol on the console. Whose dose is it?
+[beat 3.0]
+REID: A plastic cylinder's. Not your patient's.
+MAYA: [slow] Three. C T D I vol versus D L P. Paint analogy.
+[beat 3.0]
+SAM: C T D I vol is how thick the paint is. D L P is how much paint you bought.
+MAYA: [slow] And four. Why is the brain lower risk than the organs in your belly?
+[beat 3.0]
+ELI: Because adult neurons almost never divide. Radiation does its worst damage to cells that are copying their D N A. Gut, bone marrow, lung, they keep renewing. The brain mostly doesn't.
+MAYA: [laughs] Keep that one in your pocket. Dividing cells are the vulnerable ones. It's going to come back today, in a very weird way.
+MAYA: So. Today's fight. When a stroke patient hits the scanner, we have one question. How much of this brain can still be saved? And the perfusion map claims to answer it in four minutes.
+REID: [jumping in] And I'm going to argue that the best trials of the last few years say you can often make that call without it.
+SAM: And I'm going to argue that at two A M, with a real patient, I want every picture I can get.
+MAYA: [energetic] Good. Let's earn the fight first.
+[sting]
+MAYA: Segment one. Time is brain. Sam, how fast is this happening?
+SAM: [serious] There's a famous paper from two thousand six that tried to put a number on it. In a typical large vessel stroke, the patient loses about one point nine million neurons every minute.
+SAM: [slow] One point nine million. Every minute. Roughly two million brain cells while you make a cup of coffee.
+[beat 1.2]
+MAYA: Why so fast? A heart attack doesn't kill heart muscle that quickly, does it?
+ELI: [excited] This is the why I love. The brain is about two percent of your body weight, but it burns about twenty percent of your oxygen.
+ELI: [slow] Two percent of the weight. Twenty percent of the oxygen.
+[beat 1.0]
+ELI: And it keeps almost no fuel in the tank. Muscle stores sugar. Fat stores energy. The brain lives paycheque to paycheque. Cut the blood supply and it's broke within seconds.
+MAYA: [realizing] So the brain is a city with no batteries. Power goes out, everything goes out.
+SAM: Except, and this is the whole reason stroke treatment exists, not everything dies at once.
+SAM: In the middle of the territory, where flow is close to zero, cells die fast. That's the core. But around it there's a ring of brain that's getting a trickle from neighbouring arteries. Collaterals. Backroads.
+SAM: That ring is alive. But it has stopped working.
+REID: [incredulous] Wait. Alive, but not working? Why would a neuron just stop?
+ELI: [excited] To save itself! Firing signals is the most expensive thing a neuron does. Pumping ions back across the membrane after every signal eats most of its energy budget.
+ELI: So when the supply drops, the neuron does what you'd do in a power cut. It turns off the lights to save the fridge. It goes silent before it dies.
+ELI: Researchers in the early eighties measured this in animals. Here are three numbers. Just three.
+ELI: [slow] Normal brain gets about fifty units of blood flow.
+[beat 1.0]
+ELI: [slow] Below about twenty, the neurons go silent. Lights off.
+[beat 1.0]
+ELI: [slow] Below about ten, the cells start to die. The fridge fails.
+[beat 1.2]
+ELI: Fifty, normal. Twenty, silent. Ten, dying. And the units are millilitres of blood per hundred grams of brain per minute, but you can forget that. Just remember fifty, twenty, ten.
+SAM: And that silent ring has a name. The penumbra. It's the word for the half shadow around an eclipse.
+MAYA: [slow] So here's the hook. The core is the house that burned down. The penumbra is the street with the lights off.
+[beat 1.0]
+SAM: And thrombectomy is getting the power back on before the next house catches fire.
+REID: [dry] Which means the whole game is telling burned houses from dark ones. In the middle of the night. From outside.
+SAM: [emphatic] Exactly. And that's what the perfusion scan is for.
+MAYA: But wait. If two million cells die every minute, how can anyone be saved at sixteen hours? Or twenty four? By then the whole street should be ash.
+SAM: [excited] This is my favourite fact in stroke. Not everyone burns at the same speed.
+SAM: Take two patients with the exact same clot in the exact same artery. One loses most of the territory in an hour. The other is still holding a big penumbra the next morning.
+REID: Why? Same clot, same artery.
+SAM: The backroads. Collaterals. Some people are born with a rich network of small arteries connecting the territories over the surface of the brain. When the main road closes, traffic reroutes. Others have a thin network, and the street goes dark fast.
+SAM: Age, blood pressure, blood sugar, even how the circle of arteries at the base of your brain happens to be built. They all change how long the backroads hold.
+SAM: We call them fast progressors and slow progressors.
+ELI: [realizing] So the two million a minute is an average over everyone. The slow progressors are the people the late window was built for.
+SAM: [emphatic] Exactly. The clock on the wall is a rough guide. The clock that really matters is inside the patient's head.
+MAYA: [slow] Hook. It's not a time window. It's a tissue window.
+[beat 1.0]
+SAM: And the only way to read the tissue clock, at two A M, is to image it.
+[sting]
+MAYA: Segment two. How does a CT scanner see blood flow? Eli, it's an X-ray machine. Blood is basically water. How?
+ELI: [excited] We cheat. We inject a bolus of iodine contrast in the arm, fast. A short sharp slug. And then we scan the same slab of brain over and over, about every one to two seconds, for about a minute.
+ELI: Every pixel gets a little movie. It's grey, then the iodine arrives and it brightens, then it washes out and goes grey again. A hill. We call it a time density curve.
+MAYA: So every pixel has its own little hill.
+ELI: Right. And the shape of that hill tells you everything. Now here's a why that matters. In the brain, the iodine stays inside the blood vessels.
+SAM: Because of the blood brain barrier.
+ELI: Exactly. Brain capillaries are sealed tight. The cells are glued together so the brain can control exactly what gets in. Iodine molecules can't squeeze through.
+ELI: In the liver, the capillaries are leaky, so contrast spills into the tissue. In the brain, it stays in the pipes. Which means the brightening you see is pure blood. That makes the maths clean.
+MAYA: [realizing] Okay, so the barrier that keeps drugs out of the brain is the same thing that makes brain perfusion work.
+ELI: [delighted] Yes! And when the barrier breaks down, in a tumour, iodine leaks out and lights up. That's why brain tumours enhance. Same physics, opposite story.
+MAYA: Okay. So we have a hill in every pixel. What do we turn it into?
+ELI: Three maps. And I'm going to give you a highway, because these three are easy to mix up.
+ELI: Picture the blood vessels in one little block of brain as a stretch of highway.
+ELI: Map one. Blood volume. C B V. How many cars are on that stretch of road right now. It's how much blood is sitting in the tissue.
+ELI: Map two. Mean transit time. M T T. How long it takes one car to drive through that stretch.
+ELI: Map three. Blood flow. C B F. How many cars come out the far end every minute. That's the one that actually feeds the brain.
+REID: And those three are connected.
+ELI: [excited] Beautifully. Flow equals volume divided by transit time. It's called the central volume principle.
+ELI: [slow] If there are a hundred cars on the road, and each takes two minutes to get through, then fifty cars come out every minute.
+[beat 1.0]
+ELI: [slow] Flow equals volume, divided by time.
+[beat 1.0]
+SAM: And here's why it matters clinically. When an artery closes, the brain fights back. It opens up the vessels in the penumbra. Widens the road.
+SAM: So in the penumbra, the volume can look normal, or even high. But the cars are crawling. Transit time is long. So flow is low.
+SAM: In the core, the road itself collapses. Volume drops, flow drops. Everything is gone.
+MAYA: So volume is the clue that separates them.
+SAM: That's the classic teaching. In practice, modern software leans mostly on flow, and I'll tell you why in a minute.
+ELI: But there's a fourth map, and it's the one everyone argues about. T max.
+MAYA: Which is?
+ELI: [thinking] Okay. Problem first. The iodine bolus isn't a perfect instant flash. It's injected in the arm, it travels through the heart and lungs, and it smears out. A patient with a weak heart smears it more.
+ELI: So the scanner looks at a big artery and measures what actually arrived. That's called the arterial input function. And then the software mathematically removes the shape of the injection from every pixel. The fancy word is deconvolution. The plain version is subtracting the delivery truck from the package.
+ELI: What's left tells you how that tissue really responds. And T max is just how long, after the clean signal, before that tissue peaks.
+REID: So T max is a lateness measure.
+ELI: [emphatic] Exactly. T max measures lateness. C B F measures starvation.
+[beat 0.8]
+ELI: Late is not the same as starving. Blood that takes the backroads arrives late. But it might arrive in decent amounts.
+MAYA: [slow] So, the hook. T max tells you the mail is late. C B F tells you whether anyone's eating.
+[sting]
+MAYA: Okay. Pause and answer. Five seconds each. Don't look anything up.
+MAYA: [slow] Question one. Which map is about lateness, and which map is about starvation?
+[beat 5.0]
+MAYA: [slow] Question two. Why does iodine stay inside the blood vessels of the brain, but leak into the liver?
+[beat 5.0]
+ELI: One. T max is lateness. C B F, blood flow, is starvation.
+SAM: Two. The blood brain barrier. Brain capillaries are sealed tight. Liver capillaries are leaky.
+MAYA: [laughs] If you got both, you're ahead of most residents at two A M.
+[sting]
+MAYA: Segment three. Drawing the lines. Sam, the software painted a red blob and a green blob. How does it decide?
+SAM: The most widely used approach comes out of the big late window trials. Two rules. I'll go slowly.
+SAM: [slow] Rule one. The core is brain where blood flow has dropped below thirty percent of the healthy side.
+[beat 1.2]
+SAM: [slow] Rule two. The tissue at risk is brain where T max is longer than six seconds.
+[beat 1.2]
+SAM: Core, under thirty percent flow. At risk, T max over six seconds. The gap between them is the mismatch. That's the brain you're fighting for.
+MAYA: Why compare to the healthy side? Why not just use the actual flow number, the fifty, twenty, ten from earlier?
+ELI: [thinking] Honest answer. Because C T perfusion is not good at absolute numbers. The value you get depends on the scanner, the injection, the patient's heart, where you put the arterial sample. Two vendors' software can give quite different absolute flows for the same patient.
+ELI: But the other half of the brain had the same injection, the same heart, the same scanner. So it's the perfect control. Ratios cancel the noise. You've heard me say a version of this before.
+REID: [dry] You say it every episode.
+ELI: [laughing] Because it's true every episode!
+SAM: Now here's the part I really want to land, because people get it backwards. You measure the core with flow. Not with T max.
+SAM: T max overcalls. It lights up everything that's late, and lots of brain is late for reasons that won't kill it. Blood coming round on collaterals. A narrow carotid upstream. Atrial fibrillation, where the heart pumps unevenly and everything arrives late.
+SAM: [emphatic] If you call all of that dead, you'll talk yourself out of treating people who could walk out of the hospital.
+MAYA: [slow] So the rule is. Measure the core with flow. Measure the risk with time.
+[beat 1.0]
+REID: And then someone draws a line between them and says, go or no go.
+SAM: The trial that made this famous was DEFUSE three, in twenty eighteen. Patients six to sixteen hours after onset. They needed a mismatch. Here are the cutoffs. Three numbers.
+SAM: [slow] Core smaller than seventy millilitres.
+[beat 1.0]
+SAM: [slow] Tissue at risk at least one point eight times the core.
+[beat 1.0]
+SAM: [slow] And at least fifteen millilitres of savable brain.
+[beat 1.2]
+SAM: The result was dramatic. Thrombectomy roughly tripled the share of patients who ended up functionally independent. Same year, the DAWN trial showed it out to twenty four hours, using a mismatch between how sick the patient looked and how small the core was.
+MAYA: So, two thousand eighteen. Perfusion basically opened the late window.
+SAM: [warmly] It changed my job. Before that, after six hours, we mostly sent people to the ward and hoped.
+[sting]
+MAYA: Okay. Back to our cold open. The map said ninety. The truth was twelve. What happened?
+ELI: [slowly] This is the wait, what, moment. And it's the most important idea in the episode.
+ELI: C B F measures flow right now. It does not measure death.
+[beat 1.0]
+ELI: Death is low flow multiplied by time. Brain can sit below that thirty percent line for a while and still recover, if the blood comes back fast enough.
+SAM: So when you scan someone very early, say an hour after onset, and then the clot comes out quickly, a lot of what looked like core was actually brain that just hadn't had time to die yet.
+SAM: We call it the ghost core. It shows up on the map, and then it never shows up on the follow up MRI.
+REID: [incredulous] How big can the ghost be?
+SAM: There's a published case where perfusion predicted over two hundred millilitres of core, and the final infarct was about three.
+SAM: [slow] Two hundred predicted. Three real.
+[beat 1.2]
+MAYA: [stunned] That's... the map being off by almost a factor of seventy.
+ELI: [emphatic] So the hook. Perfusion photographs the fire risk, not the ashes.
+[beat 0.8]
+ELI: Early scan, fast reperfusion, the core is probably an overestimate. Late scan, slow reperfusion, the map gets more honest, because time has done its work.
+SAM: And here's a nice contrast. The plain non contrast CT does the opposite. It only shows what has already happened. Dead brain soaks up water, and water is a little darker than brain on C T. So early on, the plain scan often looks almost normal.
+SAM: We score it with ASPECTS. Ten regions of the middle cerebral artery territory. Start at ten and take one point off for every region that's gone dark.
+SAM: [slow] Ten means nothing visible yet. Low numbers mean a lot is already lost.
+[beat 1.0]
+MAYA: [realizing] So the plain scan is the rear view mirror and perfusion is the weather forecast.
+SAM: [laughs] I'm stealing that.
+[sting]
+MAYA: Segment four. The fight. Reid, you said we might not need the map at all. Make your case. The strongest version.
+REID: [emphatic] Gladly. Here's the strongest case against perfusion as the gatekeeper.
+REID: One. The large core trials. SELECT two, ANGEL ASPECT, and others, published in twenty twenty three. These deliberately took patients with big cores. The exact people DEFUSE three would have turned away. And thrombectomy still helped.
+REID: Then in twenty twenty four, LASTE went even further, down to ASPECTS of zero to two on the plain scan. Huge strokes. Still a benefit.
+REID: Two. A Dutch trial, MR CLEAN LATE, in twenty twenty three. Six to twenty four hours. They didn't select by perfusion at all. Just the C T angiogram, looking for decent collaterals. And thrombectomy still won.
+REID: Three. Perfusion costs you time, it costs dose, and it can mislead. You just heard about a two hundred millilitre ghost. Every ghost core that makes someone say no is a person who didn't get treated.
+REID: [slowly] So if big cores benefit, and an angiogram can select late patients, then the colourful map is no longer the bouncer at the door. Maybe it's a nice to have.
+MAYA: [energetic] Sam. Steelman back.
+SAM: [thinking] First, I'll concede the big point. Reid's right. The trials have moved the line. We treat cores today that we would have sent away in twenty eighteen. Perfusion is not the bouncer anymore.
+SAM: But here's my case. Trials enroll a clean slice of patients. My two A M patients don't read the inclusion criteria.
+SAM: The patient whose occlusion is small and hard to see on the angiogram. The perfusion map lights up a T max territory and points right at it.
+SAM: The patient who might be a stroke mimic. A seizure, a migraine. Normal perfusion makes me much more comfortable.
+SAM: And here in Canada, the patient who's three hours from the nearest thrombectomy centre. Before we fly someone out, a reproducible core and risk volume is a big part of that phone call.
+ELI: Can I add what would change my mind? Because I think that's the honest way to do this.
+MAYA: Go.
+ELI: [serious] Finding something is not the same as helping. In twenty twenty five, two big trials, ESCAPE MeVO and DISTAL, tested thrombectomy for smaller, more distant occlusions. The kind perfusion is great at spotting. And thrombectomy did not beat best medical care.
+ELI: So seeing it better did not make treating it better. That's a real limit on Sam's first argument.
+SAM: [reluctantly] Fair. That one stung the field.
+REID: [warmly] So here's where I land. Perfusion has gone from gatekeeper to GPS.
+REID: It no longer decides who gets through the door. It helps you find the clot, plan the route, and argue for the transfer. And anyone who still uses it as a hard no, especially on an early scan, is using last decade's rules.
+MAYA: [slow] Hook. From gatekeeper to GPS.
+[beat 1.0]
+[sting]
+MAYA: Segment five. Dose. And Reid, I know you've been waiting for this.
+REID: [dry] I have.
+ELI: Remember how perfusion works. Same slab of brain. Scanned over and over. Thirty, forty passes in a minute.
+ELI: So go back to last week's paint analogy. Normally the scanner paints a long hallway, one coat. Perfusion paints the same small wall again and again, coat after coat.
+MAYA: [realizing] So the D L P, the paint you bought, might be modest, because the wall is small. But the paint on that one wall, the C T D I vol, gets thick.
+ELI: [delighted] Exactly. Perfusion is the one exam where C T D I vol, the paint thickness, really matters for the skin and the tissue under it.
+SAM: And in two thousand nine, that became a news story. At Cedars Sinai in Los Angeles, over eighteen months, two hundred and six brain perfusion patients got up to about eight times the intended dose.
+SAM: [slowly] It was found because patients started losing their hair. In a band around the head. Exactly where the beam had been.
+[beat 1.0]
+MAYA: [stunned] Wait. Hair loss from a diagnostic scan?
+ELI: And here's the why. Remember the pocket hook from last week. Dividing cells are the vulnerable ones.
+ELI: Hair follicles are some of the fastest dividing cells in your whole body. So the scalp is the first place an overdose shows. Neurons right underneath barely noticed. The follicles gave it away.
+MAYA: [laughs] That's wild. The same rule that makes the brain lower risk is why the hair fell out.
+ELI: [emphatic] Same rule. Different tissue. That's the link.
+SAM: Temporary hair loss starts at a few gray to the skin. A normal perfusion scan should be far below that.
+REID: So what changed after?
+ELI: The industry added dose checks. Before you scan, the console warns you if you're about to exceed a threshold. The physicists' recommended warning for brain perfusion is set at six hundred milligray C T D I vol.
+ELI: [slow] Six hundred milligray. That's the warning line for one brain perfusion.
+[beat 1.0]
+ELI: [slow] And the hard alert, the are you really sure, is a thousand.
+[beat 1.0]
+ELI: A typical, well set up perfusion sits well below the warning. If you hit six hundred, something is wrong with the protocol.
+SAM: And the hardware matters. A scanner with a wide detector can cover the whole brain in one go, without moving the table. A narrower one has to shuttle back and forth to cover enough brain, which affects how often each slice gets sampled.
+REID: [dry] Let me push, though. Is perfusion dose even worth worrying about, for a stroke patient? The stroke is the emergency.
+ELI: [thinking] Honest answer, for this patient, today, the stroke wins by a mile. A properly run perfusion adds a few millisieverts of effective dose. Roughly a couple of years of natural background.
+ELI: [slow] A few millisieverts. Against two million neurons a minute.
+[beat 1.0]
+ELI: That's not close. Nobody should delay a stroke scan over dose.
+SAM: The danger was never the dose you planned. It was the dose nobody noticed. Cedars Sinai wasn't a bad trade off. It was a protocol error that ran for eighteen months because no one was looking at the number.
+REID: [warmly] So the lesson isn't scan less. It's know your number.
+MAYA: Hook. Perfusion paints the same wall again and again. Watch the thickness.
+[sting]
+MAYA: Okay. Segment six. The bridge. Eli, you've been vibrating for twenty minutes.
+ELI: [excited] I have! Because everything we just did, the bolus, the curve in every pixel, the arterial input, the deconvolution, that's not a C T idea. It's the founding idea of nuclear medicine.
+ELI: Nineteen forty five. Two physiologists, Kety and Schmidt, wanted to measure blood flow to the human brain. They had volunteers breathe a little nitrous oxide, laughing gas, and measured how fast it built up in blood going in and coming out of the brain.
+ELI: Input, output, and the brain in between. That is tracer kinetics. And every perfusion map, and every dynamic PET scan, is the grandchild of that experiment.
+SAM: And the gold standard for brain blood flow today is still a PET scan. Oxygen fifteen labelled water.
+ELI: Right. And here's the difference, with a why. Iodine stays in the vessels, because of the barrier. Water crosses it freely. It walks straight into the brain tissue.
+ELI: So C T perfusion watches the cars on the road. Oxygen fifteen water watches the cars actually pull into the driveways. That's why PET can give real absolute flow, the fifty, twenty, ten, and C T mostly gives you ratios.
+REID: [dry] So why isn't every stroke centre doing water PET?
+ELI: [laughs] Because the half life of oxygen fifteen is about two minutes. Remember our isotope rule. Minutes next door. You need a cyclotron in the building. And you can't put a stroke patient through that at two A M.
+SAM: But in cardiology, the same maths runs every day. Rubidium eighty two and ammonia PET measure blood flow to the heart muscle. Same arterial input. Same tissue curve. Same idea of flow per gram.
+ELI: [emphatic] So here's the hook for the whole episode. Every perfusion map is a detective story. What went into the artery. What showed up in the tissue. And what the tissue did in between.
+[beat 1.0]
+MAYA: [realizing] So when I'm talking to a C T customer about stroke perfusion and a PET customer about myocardial blood flow, I'm actually talking about the same maths?
+ELI: Same maths, different tracer. The C T people call it deconvolution. The PET people call it kinetic modelling. They're cousins who've never had dinner together.
+SAM: And the PET people learned the hard lessons first. The arterial input is everything. Get it wrong and every map is wrong. Every C T perfusion error I've seen at two A M traces back to that same point. A bad arterial sample, a patient who moved, a bolus that came late.
+[sting]
+MAYA: Segment seven. The customer. Imagine a mid sized Canadian hospital that wants to become a stroke centre. They ask me, do we need perfusion, and do we need the wide detector? What do I say?
+REID: [emphatic] Start with honesty. Don't sell perfusion as the gatekeeper. Their neurologists have read the large core trials. If you say you need perfusion to decide who gets thrombectomy, you lose them.
+SAM: Sell what actually happens at two A M. Speed and consistency. The scan, the angiogram and the maps done in one sitting, maps ready before the patient's off the table, the same answer whether a junior or senior is on call.
+SAM: And the transfer phone call. Clear volumes help the receiving centre say yes.
+ELI: Ask them three questions. One. Who reads it at night, and how fast do they get the maps? Two. Have they set up dose checks for perfusion, and do they know their typical C T D I vol? Three. How do they handle an early scan with a big core? Do they know about the ghost core?
+MAYA: [laughs] That third question is going to make me sound very smart.
+REID: [dry] It should. It is smart. Most people selling this have never heard of it.
+MAYA: Hook. Sell the decision speed, not the colours.
+[sting]
+MAYA: Sixty second recap. Slow and sticky. Eli, go.
+ELI: [slow] One. Brain is two percent of the weight and twenty percent of the oxygen, with no fuel in the tank. Time is brain.
+SAM: [slow] Two. Core is the burned house. Penumbra is the street with the lights off. Neurons go silent before they die. Fifty, twenty, ten.
+ELI: [slow] Three. Flow equals volume divided by transit time. Iodine stays in the brain's pipes because of the blood brain barrier.
+SAM: [slow] Four. T max is lateness. C B F is starvation. Measure the core with flow, the risk with time.
+REID: [slow] Five. Perfusion photographs the fire risk, not the ashes. Early scan plus fast reperfusion means a ghost core.
+REID: [slow] Six. From gatekeeper to GPS.
+ELI: [slow] Seven. Perfusion paints the same wall again and again. Dividing cells are vulnerable, so hair goes first.
+MAYA: [slow] And eight. Every perfusion map is a detective story. Input, tissue, and what happened in between. C T and PET share it.
+[sting]
+MAYA: Two questions for the drive. Think, don't look.
+MAYA: [slow] Question one. A patient is scanned forty minutes after onset. The map shows a large core, and the clot is pulled out twenty minutes later. Should you trust that core volume? Why or why not?
+[beat 4.0]
+MAYA: [slow] Question two. Why can oxygen fifteen water PET give an absolute blood flow, when C T perfusion mostly gives ratios?
+[beat 4.0]
+MAYA: Answers are waiting in your review deck.
+MAYA: Next time on Fusion. The heart that won't hold still. It beats while we try to photograph it. C T says, freeze it and look at the pipes. PET says, measure the flow. Who wins which patient?
+REID: [dry] I'll be arguing for whoever's losing.
+SAM: [laughs] As always.
+MAYA: Until then, I'm Maya.
+ELI: Eli.
+SAM: Sam.
+REID: And Reid. [warmly] Measure the core with flow.
+[theme_out]

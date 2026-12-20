@@ -71,9 +71,6 @@ def drone(dur):
     n = int(dur * SR); tt = np.arange(n) / SR
     x = (np.sin(2 * np.pi * 55 * tt) + 0.5 * np.sin(2 * np.pi * 82.4 * tt) + 0.3 * np.sin(2 * np.pi * 110.3 * tt)) * 0.06
     x *= 0.7 + 0.3 * np.sin(2 * np.pi * 0.1 * tt)
-    for k in np.arange(0.5, dur, 1.05):  # patient monitor beep
-        i = int(k * SR); b = np.sin(2 * np.pi * 988 * np.arange(int(0.09 * SR)) / SR) * env(int(0.09 * SR), 0.005, 0.03) * 0.05
-        x[i:i + len(b)] += b[:max(0, n - i)]
     return x * env(n, 1.5, 1.5)
 
 def tts_engine(lexicon):
