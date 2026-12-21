@@ -1,5 +1,6 @@
 # Renders a Coincidence episode script into a mixed WAV.
 # python3 render.py <script.txt> <lexicon.txt> <out.wav> [max_lines]
+# "{Chapter title}" marks a chapter; "[drone heart]" adds a soft heartbeat to the bed.
 # Script lines: "SPEAKER: text", "[sting]", "[theme]", "[theme_out]", "[drone]" (bed until next sting), "[beat 1.2]".
 import sys, os, re, random, wave
 import numpy as np, sherpa_onnx as so
@@ -73,6 +74,17 @@ def drone(dur):
     x *= 0.7 + 0.3 * np.sin(2 * np.pi * 0.1 * tt)
     return x * env(n, 1.5, 1.5)
 
+def heartbeat(dur, bpm=58):
+    # soft lub-dub that fades in under a cold open ("[drone heart]")
+    n = int(dur * SR); out = np.zeros(n + SR); step = 60 / bpm
+    def thump(f, g):
+        tt = np.arange(int(0.16 * SR)) / SR
+        return np.sin(2 * np.pi * f * tt) * np.exp(-tt * 28) * np.minimum(tt / 0.008, 1) * g
+    for k in range(int(dur / step)):
+        for off, f, g in ((0, 52, 0.30), (0.32, 66, 0.20)):
+            i = int((k * step + off) * SR); x = thump(f, g); out[i:i + len(x)] += x
+    return out[:n] * env(n, 3.0, 1.0)
+
 def tts_engine(lexicon):
     cfg = so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(kokoro=so.OfflineTtsKokoroModelConfig(
         model=D + 'model.onnx', voices=D + 'voices.bin', tokens=D + 'tokens.txt', data_dir=D + 'espeak-ng-data',
@@ -88,15 +100,17 @@ def main():
     script, lexicon, out = sys.argv[1:4]; maxl = int(sys.argv[4]) if len(sys.argv) > 4 else 10 ** 9
     tts = None if os.environ.get('VOICE_DIR') else tts_engine(lexicon)
     items = [l.strip() for l in open(script) if l.strip() and not l.startswith('#')][:maxl]
-    voice, music = [], []  # (start sample, array)
+    voice, music, chapters = [], [], []  # (start sample, array)
     pos = 0.0; prev = None; bed_start = None
     for it in items:
         if it.startswith('['):
             cue = it.strip('[]').split()
             if cue[0] == 'beat': pos += float(cue[1]); continue
-            if cue[0] == 'drone': bed_start = pos; pos += 2.0; continue
+            if cue[0] == 'drone': bed_start = pos; heart = 'heart' in cue; pos += 2.0; continue
             if bed_start is not None:
-                music.append((int(bed_start * SR), drone(pos - bed_start + 1.0))); bed_start = None
+                music.append((int(bed_start * SR), drone(pos - bed_start + 1.0)))
+                if heart: music.append((int(bed_start * SR), heartbeat(pos - bed_start)))
+                bed_start = None
             if cue[0] == 'sting':
                 s = sting(); music.append((int((pos + 0.15) * SR), s)); pos += 0.15 + 0.7 + 0.9; prev = None
             elif cue[0] == 'theme':
@@ -106,6 +120,7 @@ def main():
             elif cue[0] == 'theme_out':
                 pos += 0.6; th = theme(outro=True); music.append((int(pos * SR), th)); pos += len(th) / SR
             continue
+        if it.startswith('{'): chapters.append((pos, it.strip('{}'))); continue  # chapter marker
         who, _, text = it.partition(':'); who = who.strip()
         sid, speed, gain = CAST[who]
         text = clean(text)
@@ -142,6 +157,12 @@ def main():
     mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.9
     w = wave.open(out, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((mix * 32767).astype(np.int16).tobytes()); w.close()
+    if chapters:  # ffmpeg metadata file, so podcast apps show chapters
+        ends = [c[0] for c in chapters[1:]] + [n / SR]
+        with open(out + '.chapters', 'w') as f:
+            f.write(';FFMETADATA1\n')
+            for (s, title), e in zip(chapters, ends):
+                f.write(f'[CHAPTER]\nTIMEBASE=1/1000\nSTART={int(s * 1000)}\nEND={int(e * 1000)}\ntitle={title}\n')
     print(f'{out}: {n / SR / 60:.1f} min, {len(voice)} lines')
 
 if __name__ == '__main__':

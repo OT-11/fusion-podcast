@@ -1,0 +1,30 @@
+# Fusion, Episode 4 quiz. Five questions, a pause, the answer and the why. Same sources as ep04.txt.
+# Cast: MAYA host, ELI physicist, SAM clinician, REID steelman.
+
+[theme]
+MAYA: This is the Fusion quick quiz. Five questions on episode four. I ask, you answer out loud, then you get the why. Let's go.
+[sting]
+MAYA: Question one. A hospital wants less motion blur in its heart scans. What matters most, a wider detector, or a faster rotation?
+[beat 5.0]
+ELI: Faster rotation. The shutter speed is about half a turn, or a quarter with two tubes. Width removes the seams between beats. It doesn't freeze the motion.
+[sting]
+MAYA: Question two. Why do we trust a coronary CT more when it says no than when it says yes?
+[beat 5.0]
+SAM: Because calcium blooms. It's so bright that it spills over, and makes a narrowing look worse than it is. That creates false alarms. A clean artery has nothing to bloom.
+[sting]
+MAYA: Question three. This one was for your drive. All three arteries are diseased, but the SPECT scan looks normal. How? And what does PET add?
+[beat 6.0]
+ELI: It's balanced ischemia. SPECT compares each wall to the brightest wall. If every wall is starving, they all match, and it looks even. PET measures the actual flow, so it can show that every wall has too little in reserve.
+MAYA: Everyone in the photo is short, so nobody looks short.
+[sting]
+MAYA: Question four. Also from the drive. Somebody says SCOT-HEART proves that CT saves lives. What do you agree with, and what do you correct?
+[beat 6.0]
+REID: Agree that it was a large randomised trial, and that adding CT was followed by fewer heart attacks and coronary deaths combined. Correct two things. Overall deaths were not different. And the scan didn't treat anybody. The likely reason is better prevention, after the plaque was seen.
+SAM: And if they push you, it was one country, open label, and there were fewer events than planned.
+[sting]
+MAYA: Last one. In the ISCHEMIA trial, early stents and bypass didn't beat drugs first. So can we stop imaging stable patients?
+[beat 6.0]
+SAM: No. Most of those patients had a CT first, to rule out dangerous left main disease. Imaging helped make the drugs first plan safe. And people with severe symptoms, or a recent heart attack, weren't in the trial at all.
+[sting]
+MAYA: Five out of five? You're ready for the meeting. Three or fewer? Replay segments two and four. See you next time, on Fusion.
+[theme_out]

@@ -3,10 +3,11 @@
 # [slow] marks number lines: voiced slower and calmer. [beat n] adds silence.
 # Sources: Saver, Stroke 2006 (1.9 million neurons per minute); Astrup et al., Stroke 1981 (ischemic penumbra, flow thresholds);
 # Albers et al., NEJM 2018 DEFUSE 3 (6-16 h, core under 70 mL, ratio 1.8, mismatch 15 mL, core rCBF under 30%, Tmax over 6 s); Nogueira et al., NEJM 2018 DAWN;
-# Sarraj et al., NEJM 2023 SELECT2; Huo et al., NEJM 2023 ANGEL-ASPECT; Costalat et al., Lancet 2024 LASTE; Olthuis et al., Lancet 2023 MR CLEAN-LATE (CTA collateral selection, 6-24 h);
+# Sarraj et al., NEJM 2023 SELECT2; Huo et al., NEJM 2023 ANGEL-ASPECT; Costalat et al., NEJM 2024 LASTE; Olthuis et al., Lancet 2023 MR CLEAN-LATE (CTA collateral selection, 6-24 h);
 # Goyal et al. ESCAPE-MeVO and Psychogios et al. DISTAL, NEJM 2025 (no benefit for medium and distal occlusions); ghost infarct core case, PMC7646387;
 # FDA 2009-2010 notices on CT brain perfusion overexposure (Cedars-Sinai, 206 patients, about eight times the intended dose); AAPM dose check guidelines (brain perfusion notification 600 mGy CTDIvol; FDA suggested alert 1000 mGy);
 # Kety and Schmidt 1945 (nitrous oxide method for cerebral blood flow); O-15 half-life about 2 minutes.
+# CORRECTION 2026-12-21: the MR CLEAN LATE lines overstate the trial. It excluded patients who qualified under perfusion criteria. Corrected on air in ep04.
 
 [drone]
 SAM: [quietly] Two oh seven A M. My phone lights up on the nightstand. Code stroke.

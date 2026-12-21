@@ -31,19 +31,55 @@
   "slug": "ep03",
   "title": "3. 2 AM Stroke Code",
   "date": "2026-12-20T19:59:45Z",
-  "summary": "The perfusion map says 90 mL of dead brain; the MRI two days later says 12. Time is brain and why (2% of the weight, 20% of the oxygen), core vs penumbra (neurons go silent before they die: 50, 20, 10), the tissue window and collaterals, CBV, MTT, CBF and Tmax, the DEFUSE 3 mismatch rules, the ghost core, a steelman fight over whether perfusion still matters after the large-core trials, perfusion dose and the 2009 overdoses, and the bridge: CT perfusion and dynamic PET are the same tracer-kinetic maths. Hooks: T max is lateness, CBF is starvation; measure the core with flow, the risk with time; perfusion photographs the fire risk, not the ashes; from gatekeeper to GPS.",
+  "summary": "The perfusion map says 90 mL of dead brain; the MRI two days later says 12. Time is brain and why (2% of the weight, 20% of the oxygen), core vs penumbra (neurons go silent before they die: 50, 20, 10), the tissue window and collaterals, CBV, MTT, CBF and Tmax, the DEFUSE 3 mismatch rules, the ghost core, a steelman fight over whether perfusion still matters after the large-core trials, perfusion dose and the 2009 overdoses, and the bridge: CT perfusion and dynamic PET are the same tracer-kinetic maths. Hooks: T max is lateness, CBF is starvation; measure the core with flow, the risk with time; perfusion photographs the fire risk, not the ashes; from gatekeeper to GPS. CORRECTION (2026-12-21): the episode overstates MR CLEAN-LATE. That trial excluded patients who already qualified under the perfusion criteria, so it does not show that an angiogram can replace perfusion. The opening patient is a composite.",
   "sources": [
    "Saver, Stroke 2006: Time is brain, quantified (about 1.9 million neurons lost per minute).",
    "Astrup, Siesjo and Symon, Stroke 1981: thresholds in cerebral ischemia, the ischemic penumbra.",
    "Albers et al., NEJM 2018 (DEFUSE 3): 6-16 h, core under 70 mL, mismatch ratio 1.8 or more, mismatch volume 15 mL or more; core rCBF under 30%, Tmax over 6 s.",
    "Nogueira et al., NEJM 2018 (DAWN): 6-24 h, clinical-core mismatch.",
-   "Sarraj et al., NEJM 2023 (SELECT2); Huo et al., NEJM 2023 (ANGEL-ASPECT); Costalat et al., Lancet 2024 (LASTE): thrombectomy benefit in large cores.",
-   "Olthuis et al., Lancet 2023 (MR CLEAN-LATE): 6-24 h, selection by CTA collaterals.",
+   "Sarraj et al., NEJM 2023 (SELECT2); Huo et al., NEJM 2023 (ANGEL-ASPECT); Costalat et al., NEJM 2024 (LASTE): thrombectomy benefit in large cores.",
+   "Olthuis et al., Lancet 2023 (MR CLEAN-LATE): 6-24 h, selection by CTA collaterals in patients who did not already qualify under the DAWN/DEFUSE 3 perfusion criteria.",
    "Goyal et al. (ESCAPE-MeVO) and Psychogios et al. (DISTAL), NEJM 2025: no benefit of thrombectomy for medium and distal vessel occlusions.",
    "Ghost infarct core case report, PMC7646387 (predicted core about 202 mL, final infarct about 3 mL).",
    "FDA 2009-2010 notices; Scientific American, Oct 2009: 206 Cedars-Sinai brain perfusion patients at up to about eight times the intended dose.",
    "AAPM dose check guidelines: brain perfusion notification value 600 mGy CTDIvol; FDA-suggested alert value 1000 mGy.",
    "Kety and Schmidt, 1945: nitrous oxide method for cerebral blood flow."
+  ]
+ },
+ {
+  "n": 4,
+  "slug": "ep04",
+  "title": "4. The Heart That Won't Hold Still",
+  "date": "2026-12-21T22:57:52Z",
+  "summary": "A scan with three starving walls that looks perfectly normal. Shutter speed vs coverage, why coronary CT's no beats its yes, what CT-FFR adds, balanced ischemia, and why PET brings a ruler. With trial cards (size, centres, country, significance, power, pushback) for SCOT-HEART, PROMISE, PRECISE, DISCHARGE, PACIFIC, flurpiridaz, ISCHEMIA and CENTURY, plus a correction to episode 3. Hooks: width removes the seams, rotation freezes the motion; trust the no, question the yes; a ratio is only as good as what you divide by; predicts isn't prevents.",
+  "sources": [
+   "Cury RC et al. CAD-RADS 2.0. J Cardiovasc Comput Tomogr 2022. doi 10.1016/j.jcct.2022.07.002",
+   "ACCURACY: Budoff MJ et al. J Am Coll Cardiol 2008. doi 10.1016/j.jacc.2008.07.031",
+   "SCOT-HEART 5 years: NEJM 2018, doi 10.1056/NEJMoa1805971; 10 years: Lancet 2025, doi 10.1016/S0140-6736(24)02679-5",
+   "PROMISE: Douglas PS et al. NEJM 2015. doi 10.1056/NEJMoa1415516",
+   "TARGET-CTCA: Lee KK et al. NEJM 2026. doi 10.1056/NEJMoa2608903",
+   "PRECISE: JAMA Cardiol 2023. doi 10.1001/jamacardio.2023.2595",
+   "DISCHARGE: NEJM 2022. doi 10.1056/NEJMoa2200963",
+   "Murthy VL et al. Circulation 2011. doi 10.1161/CIRCULATIONAHA.111.050427",
+   "Quantification of myocardial blood flow, joint SNMMI/ASNC position paper (flow reserve cut-offs). doi 10.1007/s12350-017-1110-x",
+   "Balanced ischemia: Dorbala S et al. J Nucl Med 2007;48:349.",
+   "PACIFIC: Danad I et al. JAMA Cardiol 2017. doi 10.1001/jamacardio.2017.2471",
+   "Flurpiridaz, second phase 3: JACC 2023, doi 10.1016/j.jacc.2023.08.016; first phase 3: JACC 2020, doi 10.1016/j.jacc.2020.05.063",
+   "ISCHEMIA: Maron DJ et al. NEJM 2020. doi 10.1056/NEJMoa1915922",
+   "CENTURY: Gould KL et al. Eur Heart J 2025. doi 10.1093/eurheartj/ehaf356 (correction: 10.1093/eurheartj/ehaf446)",
+   "2021 AHA/ACC chest pain guideline.",
+   "MR CLEAN-LATE: Olthuis SGH et al. Lancet 2023, doi 10.1016/S0140-6736(23)00575-5; DEFUSE 3: Albers GW et al. NEJM 2018, doi 10.1056/NEJMoa1713973"
+  ]
+ },
+ {
+  "n": 4.5,
+  "slug": "ep04-quiz",
+  "type": "bonus",
+  "title": "4. Quick quiz: The Heart That Won't Hold Still",
+  "date": "2026-12-21T22:58:52Z",
+  "summary": "Five questions on episode 4, each with a pause, the answer and the why. Includes the answers to the two drive questions.",
+  "sources": [
+   "Same sources as episode 4."
   ]
  }
 ]

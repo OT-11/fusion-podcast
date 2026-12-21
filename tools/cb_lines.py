@@ -22,7 +22,7 @@ def chunks(text, lim=280):
 def main():
     script, cache = sys.argv[1:3]; a = int(sys.argv[3]) if len(sys.argv) > 3 else 0; n = int(sys.argv[4]) if len(sys.argv) > 4 else 10**9
     os.makedirs(cache, exist_ok=True)
-    lines = [l.strip() for l in open(script) if l.strip() and l[0] not in '#[']
+    lines = [l.strip() for l in open(script) if l.strip() and l[0] not in '#[{']
     m = ChatterboxTTS.from_pretrained(device=DEVICE)
     import copy; builtin = copy.deepcopy(m.conds) if BUILTIN else None  # Chatterbox's own voice, if any character uses it
     for i, l in enumerate(lines[a:a + n], a):

@@ -1,0 +1,311 @@
+# Fusion, Episode 4: The Heart That Won't Hold Still
+# Cast: MAYA host, ELI physicist, SAM clinician, REID steelman. Voices: Qwen3-TTS (tools/qwen_lines.py). [slow] = slower delivery.
+# Every trial figure below was checked against the abstract or full text on 2026-12-21. Sources are listed in episodes.json.
+
+{The perfect scan}
+[drone heart]
+SAM: [quietly] The scan was perfect. That was the problem.
+[beat 0.8]
+SAM: Picture a man, sixty one. Tight chest every time he climbs the stairs. We put him on the nuclear camera, stress and rest, and we look at the pictures of his heart muscle.
+SAM: Smooth. Even. Every wall glowing exactly as brightly as every other wall.
+SAM: [slowly] The report says, no significant perfusion defect. He goes home relieved.
+[beat 0.8]
+SAM: A week later he's on the cath table. The left artery is choked. The right artery is choked. The one round the back is choked.
+[beat 1.0]
+SAM: [serious] Every wall of his heart was starving. And because they were all starving equally, the picture looked normal.
+[beat 1.2]
+SAM: So how does a scan that measures blood flow miss a heart that has none to spare?
+[sting]
+[theme]
+MAYA: Welcome back to Fusion! I'm Maya. That patient is a composite, not a real person, but the trap is very real. And today you're going to learn how to see it.
+MAYA: Sam's here.
+SAM: Hello. And yes, we all sound a bit different. New microphones, same arguments.
+MAYA: Eli.
+ELI: Today is my favourite problem in all of imaging. How do you take a sharp photo of something that never, ever stops moving?
+MAYA: And Reid.
+REID: I brought a stack of trials, and the best argument against every one of them.
+MAYA: That's new, so let me explain it. From now on, when we lean on a big trial, you get a trial card. What it found, how many patients, how many centres, where, was it statistically significant, was it big enough, and what will somebody throw at you in a meeting.
+REID: Because quoting a trial is easy. Surviving the follow up question is the job.
+[sting]
+{A correction, and two trial cards}
+MAYA: First, a correction. We got something wrong last week, and we'd rather tell you than hope you didn't notice. Reid.
+REID: This one's mine. I said the Dutch stroke trial, MR CLEAN LATE, proved you can pick late patients without perfusion. I left out something important.
+REID: That trial excluded patients who already qualified for treatment under the perfusion rules. Those patients were simply treated. So it did not test collaterals against perfusion.
+ELI: What it did show is that some patients who miss the perfusion criteria still benefit, if they have collateral flow on the angiogram.
+REID: Which is a real finding. It's just a smaller claim than the one I made. So, here's the card, done properly.
+REID: [slow] MR CLEAN LATE. Five hundred and two patients analysed. Eighteen centres. One country, the Netherlands.
+[beat 0.8]
+REID: Better recovery with thrombectomy, and it was statistically significant. The pushback? More brain bleeds. Seven percent, against two percent. And those excluded patients.
+MAYA: And since we're here, do DEFUSE three. That's the one people quote most.
+REID: [slow] DEFUSE three. A hundred and eighty two patients. Thirty eight centres, all in the United States.
+[beat 0.8]
+REID: [slow] Functional independence, forty five percent with thrombectomy. Seventeen percent without. Highly significant.
+[beat 0.8]
+REID: The pushback. It stopped early, at a hundred and eighty two out of a planned maximum of four hundred and seventy six. Trials that stop early for benefit tend to overstate the size of the benefit.
+SAM: And the patients were hand picked. The typical core was only about ten millilitres. These were people with excellent backroads.
+MAYA: Quick recall, then. Two hooks from last week. In a stroke, do you measure the core with flow, or with time?
+[beat 3.0]
+SAM: With flow. Time, T max, shows you what's at risk.
+MAYA: And here's one that matters today. Why does CT perfusion compare the sick side of the brain to the healthy side?
+[beat 3.0]
+ELI: Because the absolute numbers are shaky, and the healthy side is a built in control. Ratios cancel the errors.
+MAYA: Hold on to that. Because later today, that exact trick is going to betray us.
+[sting]
+{1. Freezing the heart}
+MAYA: Segment one. Freezing the heart. Eli, why is this so hard?
+ELI: Think about photographing a hummingbird. You don't need more photos. You need a faster shutter.
+ELI: In CT, the shutter speed is called temporal resolution. It's how long the scanner has to collect data to build one single image. If the artery moves during that time, it smears.
+MAYA: And this is the one people mix up. So what is it not?
+ELI: It's not how many images you make per second. And it's not how long the computer takes to process them. You can take a thousand blurry photos very quickly. They're all still blurry.
+MAYA: So here's the hook. Shutter speed is about one photo. Not about how many.
+[beat 0.8]
+ELI: Now, how fast is the shutter? The scanner doesn't need a full spin to make an image. It needs about half a turn. The reason is that an X-ray from the front and an X-ray from the back pass through the same tissue. The second half turn mostly repeats the first.
+ELI: [slow] So. Shutter speed is roughly half the rotation time.
+[beat 1.0]
+ELI: [slow] If the gantry spins once in a quarter of a second, the shutter is about an eighth of a second. Call it a hundred and twenty five milliseconds.
+[beat 1.2]
+REID: And the scanners with two X-ray tubes?
+ELI: Two tubes, sitting at right angles, each cover half of the job. So the shutter drops to about a quarter of the rotation.
+SAM: Let me say why the shutter fights the heart rate. At sixty beats a minute, you get one second per beat, and a nice long pause in the middle of it, when the heart has filled and is just waiting. That's late diastole. That's when we shoot.
+SAM: But speed the heart up, and it doesn't shrink every part of the beat evenly. The squeeze stays nearly the same length. The rest gets crushed.
+MAYA: So the quiet moment disappears first.
+SAM: Exactly. So we often give a beta blocker, and the usual target is sixty beats a minute or lower. We're not making the scanner faster. We're making the pause longer.
+ELI: And if the heart rate stays high, above about sixty five to seventy, the calmest moment often moves. It's now at the end of the squeeze. So you shoot there instead.
+MAYA: Hook. Speed up the gantry, or slow down the heart. Either way, you're buying stillness.
+[beat 0.8]
+REID: What about the big wide detectors? A sales sheet will tell you the whole heart in one beat.
+ELI: True, and useful. But it solves a different problem. A wide detector covers the whole heart in one go, so you don't have to stitch slices from several beats together. That removes the seams.
+ELI: It does not make the shutter faster. Coverage and shutter speed are two separate numbers. If a customer asks about motion blur, and someone answers with detector width, they've answered the wrong question.
+MAYA: That one's worth rewinding. Width removes the seams. Rotation freezes the motion.
+[sting]
+{2. Trust the no, question the yes}
+MAYA: Segment two. What the CT is actually good at. Sam?
+SAM: One word. No. Coronary CT is the best "no" in cardiology.
+SAM: If the scan is good quality and the arteries look clean, serious narrowing is very unlikely. I can send that person home with real confidence.
+MAYA: Trial card.
+REID: [slow] ACCURACY. Two hundred and thirty patients with chest pain. Sixteen centres. Everyone had the CT and the invasive angiogram.
+[beat 0.8]
+REID: [slow] Negative predictive value, ninety nine percent. When the CT said no, it was right ninety nine times out of a hundred.
+[beat 1.0]
+REID: [slow] But the positive predictive value was sixty four percent. When the CT said yes, it was wrong about one time in three.
+[beat 1.0]
+REID: The pushback. It's small. It's from two thousand and eight, on older sixty four slice scanners. And predictive values depend on who you scan. In a sicker group of patients, that ninety nine would fall.
+MAYA: Why is yes so much weaker than no?
+ELI: Mostly calcium. Calcium is dense and bright, and its brightness spills into the pixels next door. So a small rock in the wall looks like a big rock blocking the pipe. We call it blooming. It makes narrowings look worse than they are.
+SAM: And in that trial, specificity dropped in patients with a lot of calcium. Exactly as you'd expect.
+MAYA: Hook. Trust the no. Question the yes.
+[beat 1.0]
+MAYA: So does finding all this actually help people live longer? This is the big fight in cardiac CT. Reid, start with the famous one.
+REID: [slow] SCOT-HEART. Four thousand, one hundred and forty six patients with stable chest pain. Twelve clinics. One country, Scotland.
+[beat 1.0]
+REID: Half got standard care. Half got standard care plus a CT. Then they waited five years, and counted deaths from coronary disease and heart attacks.
+REID: [slow] Standard care, three point nine percent. With CT, two point three percent.
+[beat 1.0]
+REID: That's about a forty percent relative reduction. Highly significant. And at ten years the gap was smaller, but still there, and still just significant.
+MAYA: That sounds like a slam dunk.
+REID: It's the best card CT has. Now watch me attack it.
+REID: One. The scan doesn't treat anybody. The number of stents and bypasses ended up the same in both groups. So the benefit has to come from people being put on preventive drugs. And the difference in drug use was modest. Critics say, too modest to explain an effect that big.
+REID: Two. It was open label. Everybody knew who had been scanned. And there was no formal committee checking each heart attack. They used hospital codes.
+REID: Three. The trial was sized assuming about thirteen percent of patients would have an event. It got under four. So it all rests on a hundred and twenty nine events.
+REID: And four. Overall deaths were not different.
+SAM: Okay, my turn. The steelman for it. Heart attacks are not a soft outcome. And seeing plaque in your own arteries is a powerful thing. Patients take the tablets. Doctors prescribe them. The ten year data still points the same way.
+ELI: And my honest read. The direction is believable. The size is probably flattering. I'd say CT likely prevents heart attacks by finding plaque early. I would not promise anyone forty percent.
+MAYA: So how do I say it in a meeting?
+ELI: Say this. In SCOT-HEART, adding CT to standard care was associated with fewer heart attacks at five and ten years, without a difference in overall mortality. Every word of that is defensible.
+[beat 1.0]
+MAYA: Now the one the other side quotes.
+REID: [slow] PROMISE. Ten thousand and three patients. A hundred and ninety three sites across North America. CT first, against stress testing first.
+[beat 1.0]
+REID: [slow] Events with CT, three point three percent. Events with stress testing, three point zero. No significant difference.
+[beat 1.0]
+MAYA: So it was a draw.
+REID: Careful! This is where people trip. PROMISE was designed to show CT was better. It didn't. That is not the same as proving they're equal.
+ELI: It was planned with ninety percent power, but that assumed eight percent of patients would have an event. Only three percent did. Fewer events means less certainty. The result still allows CT to be anywhere from seventeen percent better to twenty nine percent worse.
+MAYA: Hook. No difference found is not the same as no difference.
+[beat 1.0]
+SAM: And the median follow up was only about two years. Prevention takes longer than that to pay off.
+REID: One more, for balance, because it's brand new. It's a trial called Target, C T C A. Published in August, twenty twenty six.
+REID: [slow] Three thousand, one hundred and seventy patients. Fourteen hospitals in the United Kingdom.
+REID: These were people who came to emergency, had a heart attack ruled out, but whose blood test put them at intermediate risk. Half were sent for an outpatient CT. After about three years, there was no significant difference. Seven point one percent, against seven point three.
+SAM: So the lesson is, CT isn't magic for everyone with chest pain. Who you scan matters.
+[sting]
+{Pause and answer}
+MAYA: Pause and answer. Five seconds each, and don't look anything up.
+MAYA: [slow] Question one. A colleague says our scanner covers the whole heart in one beat, so motion blur isn't a problem. What's wrong with that sentence?
+[beat 5.0]
+MAYA: [slow] Question two. PROMISE found no significant difference. Can you say that CT and stress testing are proven equal?
+[beat 5.0]
+ELI: One. Coverage isn't shutter speed. Width removes the seams. Rotation time freezes the motion.
+REID: Two. No. It failed to show CT was better. It wasn't able to prove they're the same.
+MAYA: If you got that second one, you're already ahead of most slide decks.
+[sting]
+{3. Pipes and flow}
+MAYA: Segment three. Pipes and flow. Eli, we've got a CT showing a sixty percent narrowing. Is that bad?
+ELI: I have no idea. And neither does anyone else, from that picture alone.
+MAYA: Say more!
+ELI: A narrowing is a shape. What the muscle cares about is flow. At rest, your heart doesn't need much, and the small vessels downstream can open up to make up for a narrowing. So at rest, everything looks fine.
+ELI: Then you climb the stairs. The heart asks for several times more blood. But those small vessels are already wide open. There's nothing left to give.
+MAYA: So the narrowing hides, until you make the heart ask for more.
+SAM: Which is why every flow test has a stress part. Stress isn't a detail. It's the question.
+MAYA: Hook. At rest, the heart hides it. Under stress, it confesses.
+[beat 1.0]
+SAM: This is also why a mid range narrowing gets its own category. In CAD-RADS, the reporting system for these scans, fifty to sixty nine percent is a three. And the usual next step is to prove it, with a functional test.
+MAYA: And CT can now try to do that itself.
+ELI: It's called CT derived F F R. Fractional flow reserve. It takes the shape of the arteries from the CT, and a computer simulates how blood would flow through them. The answer is a pressure ratio. How much pressure survives past the narrowing.
+ELI: [slow] One means nothing is lost. The usual invasive cut off is point eight. At or below that, the narrowing probably matters.
+[beat 1.0]
+ELI: And the CT version isn't exact, so there's a grey zone. Point seven six to point eight. Don't hang a stent on one decimal place.
+MAYA: Does it change what happens to patients?
+REID: [slow] Trial card. PRECISE. Two thousand, one hundred and three patients. Sixty five sites, in North America and Europe.
+[beat 0.8]
+REID: They compared usual testing against a smarter plan. The lowest risk people could skip testing at first. Everyone else got a CT, with CT F F R if it was needed.
+REID: [slow] The combined endpoint. Four point two percent with the smart plan. Eleven point three percent with usual care. Highly significant, and well powered.
+[beat 1.0]
+MAYA: Great result!
+REID: Read the label. That endpoint combined three things. Death, heart attack, and having an invasive angiogram that found nothing. Nearly all of the win was the last one. Fewer unnecessary angiograms.
+REID: Deaths and heart attacks together were not significantly different. And the count of heart attacks was actually higher in the smart group, thirteen against five. That wasn't statistically significant, but somebody will bring it up.
+SAM: And who paid?
+REID: The company that makes the CT F F R software. That doesn't make it wrong. It does mean you say it first, before they do.
+MAYA: Hook. When an endpoint is a bundle, ask which piece did the work.
+[beat 1.0]
+MAYA: And what about skipping the CT, and going straight to the invasive angiogram? That was the old default.
+REID: [slow] DISCHARGE. Three thousand, five hundred and sixty one patients. Twenty six centres, in sixteen European countries.
+[beat 0.8]
+REID: [slow] Major cardiac events. Two point one percent starting with CT. Three percent starting with the catheter. Not significant.
+[beat 0.8]
+REID: But serious complications from the procedure? Half a percent with CT, against one point nine. About a quarter as many.
+ELI: Pushback. They planned for eighty percent power, so it was sized for a fairly big difference, and it couldn't rule out a smaller one. And patients knew which test they got.
+SAM: So the fair sentence is this. Starting with CT gave similar outcomes, with fewer serious procedure complications. For stable patients at intermediate risk, that's a strong reason to start with the CT.
+[sting]
+{4. The perfect scan that wasn't}
+MAYA: Segment four. The perfect scan that wasn't. Sam, go back to our man from the opening.
+SAM: He had a SPECT scan. SPECT shows you where the tracer went. The brightest wall is called a hundred percent, and everything else is compared to it.
+MAYA: Wait. That's the ratio trick from the brain!
+ELI: Yes! In the brain it works, because a stroke usually hits one side, and the other side is healthy. You have a good control.
+ELI: But in this man's heart, all three arteries were bad. There was no healthy side. We compared starving muscle to starving muscle, and got a hundred percent everywhere.
+MAYA: [slowly] So a ratio is only as good as the thing you divide by.
+[beat 1.0]
+SAM: It's called balanced ischemia. And let me be fair to SPECT. A completely normal looking scan in someone with disease that bad is uncommon.
+SAM: What's much more common is that SPECT shows the single worst wall, and misses how bad the other two are. You see one problem. There are three.
+MAYA: Hook. Everyone in the photo is short, so nobody looks short.
+[beat 1.0]
+MAYA: And how does PET fix it?
+ELI: PET brings a ruler. It can measure the actual flow, in millilitres, per minute, per gram of muscle. Not brighter or dimmer. An amount.
+MAYA: Why can PET do that, when standard SPECT usually doesn't?
+ELI: Three things you already know from this show. One, attenuation correction. That's episode one. PET can correct properly for the body in the way. Two, PET is sensitive enough to film the tracer from the second it arrives, so you get a movie, not a photo.
+ELI: And three, the maths from last week. What went in through the artery. What turned up in the muscle. And what happened in between. Same detective story, different organ.
+REID: To be accurate, some newer SPECT cameras can estimate flow as well. It's just not routine.
+ELI: Correct. And then you do it twice. Once at rest, once under stress. Divide one by the other, and you get flow reserve. How much extra your heart can call on.
+ELI: [slow] Reserve of three means flow triples under stress. Around two or more is generally reassuring. Below one point five is worrying.
+[beat 1.2]
+MAYA: So it's a savings account. It's not what you're spending. It's what you've got left for an emergency.
+SAM: And our man had no savings in any account. PET would have shown low reserve everywhere, even though the picture looked smooth.
+REID: Trial card. And careful, this one isn't a trial.
+REID: [slow] Murthy, twenty eleven. Two thousand, seven hundred and eighty three patients, all from one hospital in Boston.
+[beat 0.8]
+REID: [slow] People with the lowest reserve, under one point five, had more than five times the risk of cardiac death, compared with people with the highest.
+[beat 1.0]
+REID: Very significant, and it added information beyond the pictures. The pushback. It's observational. Low reserve predicts risk. It doesn't prove that fixing low reserve saves you.
+MAYA: Predicts isn't prevents.
+REID: That's the hook. Predicts isn't prevents.
+[beat 1.0]
+SAM: And there's one more group PET helps. People with chest pain whose arteries look clean on CT. Sometimes the trouble is in the tiny vessels, far too small for any CT to see. Clean pipes, poor flow. A flow measurement can pick that up.
+MAYA: So the trust the no rule has a footnote.
+SAM: It does. CT's no means no big blockage. It doesn't mean no heart problem.
+[sting]
+{5. Head to head}
+MAYA: Segment five. Head to head. Has anyone just lined them all up?
+REID: [slow] PACIFIC. Two hundred and eight patients. One centre, in Amsterdam. Every patient had the CT, the SPECT, the PET, and then invasive pressure measurements in all their arteries.
+[beat 1.0]
+REID: [slow] Overall accuracy. PET, eighty five percent. SPECT, seventy seven. CT, seventy four. PET was significantly better than both.
+[beat 1.2]
+SAM: And the pattern underneath is lovely. CT caught ninety percent of the real problems, but raised a lot of false alarms. SPECT hardly ever raised a false alarm, but it caught only fifty seven percent. PET was strong at both.
+REID: The pushback. One expert centre. And they used oxygen fifteen water, with measured flow. Most hospitals don't have that tracer. Its half life is about two minutes, so you need a cyclotron on site. So you can't just paste those numbers onto your own PET programme.
+REID: Also, the reference was a pressure test, about function and not shape. That naturally favours the functional tests. And accuracy isn't outcomes. Nobody in PACIFIC was shown to live longer because of a PET scan.
+MAYA: So what do hospitals use instead?
+ELI: Rubidium eighty two is the workhorse. Half life, seventy six seconds. It comes from a generator, so there's no cyclotron. But it's so short lived that you basically can't exercise the patient. You use a drug to stress the heart.
+ELI: There's ammonia, about ten minutes, which usually needs a cyclotron very close by. And now there's flurpiridaz, labelled with fluorine eighteen. Half life, a hundred and nine minutes.
+SAM: And that number changes the logistics. You can make it somewhere else and drive it over. And you can put the patient on a treadmill.
+MAYA: Hours drive, minutes stay next door. That's our isotope rule again. Is it any good? Trial card.
+REID: [slow] The second flurpiridaz trial. Seven hundred and thirty enrolled, five hundred and seventy eight analysed. Forty eight sites, in the United States, Canada and Europe.
+[beat 1.0]
+REID: [slow] Sensitivity, eighty percent, against sixty nine for SPECT. Significantly better. Specificity, sixty four, against sixty two. Not worse.
+[beat 1.0]
+REID: Now, listen closely, because this is one where you need to be ready.
+REID: One. It was sponsored by GE HealthCare, who sell it. If you work there, say so before anyone asks.
+REID: Two. This was the second phase three trial. In the first one, sensitivity won, but specificity missed its target. Seventy six percent, against eighty seven for SPECT.
+REID: Three. It met its goal with two of the three readers, not all three. And four, it was judged against how narrow the artery looked, not against flow. So some of those false positives may have been real flow problems.
+ELI: That last one cuts both ways. It's a plausible defence. It isn't proof.
+SAM: And one for Maya's world. It's approved in the United States. Before you mention it to a Canadian customer, check the current Health Canada status. Don't assume.
+MAYA: Noted, and underlined.
+[sting]
+{6. Does fixing it help?}
+MAYA: Segment six. The uncomfortable one. Say we find the blocked artery, and the muscle is starving. We fix it, and the patient lives longer. Right?
+REID: Not necessarily. This is the trial card that everybody in cardiology has to know.
+REID: [slow] ISCHEMIA. Five thousand, one hundred and seventy nine patients. Three hundred and twenty sites. Thirty seven countries. All with moderate or severe ischemia on testing.
+[beat 1.0]
+REID: Half went for an early angiogram, and stents or bypass if possible, plus drugs. Half got drugs first.
+REID: [slow] At five years, sixteen point four percent had an event with the early procedure. Eighteen point two with drugs first. Not a significant difference. And deaths were almost identical. A hundred and forty five, against a hundred and forty four.
+[beat 1.2]
+MAYA: [slowly] So even with proven ischemia, opening the artery early didn't save lives.
+REID: In stable patients, over about three years. That's the careful way to say it. The pushback. They wanted eight thousand patients and got just over five. Events were fewer than expected. And they left out the sickest people. Significant left main disease, very weak hearts, recent heart attacks, unbearable symptoms.
+SAM: Those exclusions matter a lot. If you're having a heart attack right now, none of this applies. Go and open the artery.
+MAYA: So Reid, take the gloves off. Why are we doing any of these scans?
+REID: Here's the strongest case against. If fixing ischemia doesn't save stable patients, then finding ischemia is just expensive colouring in. Give everyone good drugs, and save the money.
+SAM: And here's the strongest case for. Most of those patients had a CT before they were randomised. It was used to rule out dangerous left main disease. So ISCHEMIA doesn't show that you can skip imaging. It relied on imaging to make drugs first safe.
+REID: That is annoyingly good.
+SAM: And patients don't only want to live longer. They want to climb the stairs. The test tells you if the pain is really coming from the heart.
+ELI: And there's one newer piece. CENTURY, published in twenty twenty five.
+REID: [slow] One thousand and twenty eight patients. One centre, in Houston. A full programme of lifestyle, drugs, and a PET scan to guide who really needed a procedure.
+REID: [slow] Deaths, over up to eleven years. Four point seven percent, against eight point two with standard care. Statistically significant.
+[beat 1.0]
+MAYA: So, PET scans save lives?
+REID: No! And please don't ever say that. Both groups had PET scans. One group saw their results, and got the whole package. Coaching, targets, a phone line open day and night. The other group mostly wasn't told, unless the scan looked dangerous. You can't pull out one ingredient and give it the credit. Plus it's a single centre, and its main goal was risk factor scores, not deaths.
+ELI: And one number worth keeping. Guided by the PET, only about five percent of these patients had an early procedure.
+MAYA: Hook. A scan never saved anyone. The decision after it might.
+[sting]
+{Who wins which patient}
+MAYA: Okay. Bring it home. Pipes or flow. Who wins which patient?
+SAM: Start with this. Younger patient, no known heart disease, new chest pain. CT first. You want the powerful no, and if there's early plaque, you want to know.
+SAM: Now flip it. Older patient, known disease, old stents, lots of calcium. The CT will bloom all over the place. And you already know the pipes are bad. The question is whether the muscle is suffering. That's a flow question. PET if you have it, or SPECT, stress echo, or MRI.
+ELI: The twenty twenty one American chest pain guideline leans the same way. It favours CT in people under sixty five without known disease, and stress imaging from sixty five up. And where both are available, it calls it reasonable to choose PET over SPECT, for better accuracy and fewer unclear results.
+REID: That's an American guideline. In a Canadian room, know which guidance your customer actually follows.
+MAYA: So the bridge, for me, in one line. CT shows the pipes. PET measures the flow. And they're not rivals. They're answering two different questions.
+ELI: And in a PET CT, they even share a bed. The CT gives PET its attenuation map. And if the heart or the breathing shifts between the two, you can create a fake defect, in the wall next to the lung.
+SAM: The liver that moved into the lung! It's episode one, in the heart.
+ELI: Everything connects.
+REID: And there it is.
+[sting]
+{The customer question}
+MAYA: Now the customer. A hospital asks me, should we grow cardiac CT, or start cardiac PET? What do I ask back?
+SAM: Ask who's in the waiting room. Mostly new chest pain, with no history? Or mostly known disease, stents, and larger patients?
+ELI: Ask what their heart rate process is. Who gives the beta blocker, and what do they do when it doesn't work? A fast gantry can't rescue a chaotic process.
+REID: And ask how many of their patients go for an invasive angiogram and come back with nothing found. That's the number PRECISE moved. If they don't know it, you've just given them a useful project.
+MAYA: Hook. Don't sell the pipes or the flow. Sell the right question.
+[sting]
+{Recap}
+MAYA: The recap. Eli, go.
+ELI: One. Temporal resolution is shutter speed. One photo, not how many. About half a rotation with one tube, a quarter with two.
+SAM: Two. Width removes the seams. Rotation freezes the motion. And a slower heart gives you a longer pause.
+REID: Three. Trust the no, question the yes. Calcium blooms.
+ELI: Four. At rest the heart hides it. Under stress, it confesses.
+SAM: Five. A ratio is only as good as what you divide by. PET brings a ruler.
+REID: Six. No difference found is not the same as no difference. When an endpoint is a bundle, ask which piece did the work. And predicts isn't prevents.
+MAYA: And seven. CT shows the pipes. PET measures the flow.
+[sting]
+{Questions for the drive}
+MAYA: Two questions for the drive.
+MAYA: [slow] Question one. A patient with disease in all three arteries has a normal looking SPECT scan. How is that possible, and what would PET add?
+[beat 4.0]
+MAYA: [slow] Question two. Someone tells you SCOT-HEART proves that CT saves lives. What do you agree with, and what do you correct?
+[beat 4.0]
+MAYA: The answers are in the quiz episode, right after this one.
+MAYA: Next time on Fusion. A lump on a kidney. The scan says thirty Hounsfield units, and the whole question is whether there's iodine inside it, or nothing at all. The iodine that isn't there.
+REID: I'll be arguing that it's a cyst.
+SAM: You don't know that.
+REID: Nobody does. That's the episode.
+MAYA: Until then, I'm Maya.
+ELI: I'm Eli.
+SAM: I'm Sam.
+REID: And I'm Reid. Know the trial, and know the pushback.
+[theme_out]

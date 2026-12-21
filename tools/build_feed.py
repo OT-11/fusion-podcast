@@ -17,8 +17,8 @@ for e in sorted(eps, key=lambda e: e['n'], reverse=True):
       <title>{html.escape(e['title'])}</title>
       <description>{html.escape(desc)}</description>
       <itunes:summary>{html.escape(desc)}</itunes:summary>
-      <itunes:episode>{e['n']}</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>{int(e['n'])}</itunes:episode>
+      <itunes:episodeType>{e.get('type', 'full')}</itunes:episodeType>
       <guid isPermaLink="false">fusion-{e["slug"]}-{e.get("rev",1)}</guid>
       <pubDate>{pub}</pubDate>
       <enclosure url="{BASE}{mp3}" length="{os.path.getsize(mp3)}" type="audio/mpeg"/>
