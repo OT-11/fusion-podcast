@@ -1,0 +1,382 @@
+# Fusion, Episode 5: The Iodine That Isn't There
+# Cast: MAYA host (new, lower voice), ELI physicist, SAM clinician, REID steelman. Voices: Qwen3-TTS. [slow] = slower delivery, [cut] = interrupts the line before.
+# Writing rules from Owen's ep4 feedback: one story carried through, people interrupt, get things wrong and change their minds, no labelled "hooks",
+# no "it's not X, it's Y" sayings, no neat list-of-three wrap-ups. Every figure was checked against the abstract (2026-12-22); sources in episodes.json.
+
+{Friday night}
+[drone heart]
+SAM: Friday night, twenty to ten. Carol's on the couch with her laptop, and an email comes in. You have a new result.
+SAM: She'd had a CT the day before. Sore stomach. It had already gone away, she'd nearly forgotten about it.
+SAM: So she clicks. And she scrolls past a lot of words she doesn't know, and then she gets to one she does.
+[beat 0.8]
+SAM: Mass. Left kidney. Two centimetres. Indeterminate.
+[beat 1.0]
+SAM: Her doctor's office opens Monday at nine.
+[beat 1.2]
+SAM: Now, same week, same hospital, there's a man called Gord. Gord has the same scan, and it finds nearly the same thing. Two centimetres, in the kidney, same brightness. Except in Gord's report it's one line, at the bottom of page two. Probably a cyst.
+SAM: And nobody calls Gord at all.
+[beat 1.0]
+SAM: One of those two people has cancer.
+[beat 1.4]
+MAYA: Which one?
+SAM: You'll have to wait.
+MAYA: Oh, I hate you.
+[sting]
+[theme]
+MAYA: This is Fusion. I'm Maya. And yes, I sound different. I had a long talk with a producer.
+MAYA: Carol and Gord are made up. Sam built them out of patients like the ones he sees. Everything we say about the scans is real, and we checked it. With me, Sam, who won't tell me how it ends.
+SAM: Nope.
+MAYA: Eli, our physicist.
+ELI: Hi! I've been told to use fewer metaphors.
+MAYA: By who?
+ELI: By everybody.
+MAYA: And Reid, who argues with people for a living.
+REID: Both cysts.
+MAYA: Sorry?
+REID: Carol and Gord. They're both cysts. I'll put lunch on it.
+SAM: You haven't heard anything yet.
+REID: I heard two centimetres and kidney. Lunch.
+SAM: Fine. Lunch.
+[sting]
+{Why it's called attenuation correction}
+MAYA: Okay, before the kidneys, I have a confession, and I think some of you are going to be with me on this. PET CT. SPECT CT. Everyone says the CT is there for attenuation correction. I've said it. In meetings. With confidence.
+MAYA: And last week somebody asked me why it's called that, and I opened my mouth, and nothing came out.
+ELI: Oh, that's a good one, though. Okay. Can I do one metaphor?
+REID: One.
+ELI: There's a lamp somewhere in a foggy field. You're standing at the edge, trying to work out how bright it is. It looks dim. Is it a dim lamp? Or is it a bright lamp with a lot of fog in the way?
+MAYA: I can't tell.
+ELI: You can't tell! That's the whole problem with PET. The tracer's the lamp. Your patient is the fog. The light heads out, and the body swallows a lot of it on the way.
+MAYA: And the swallowing is the attenuation.
+ELI: That's all the word means. Photons that set off and never arrived.
+MAYA: How many are we talking? Like, ten percent?
+ELI: [slow] Take thirty centimetres of soft tissue. A fairly ordinary belly. About one pair in eighteen gets out clean.
+[beat 0.8]
+MAYA: One in eighteen?
+ELI: The other seventeen got absorbed, or knocked off course.
+MAYA: So we're building the picture out of the leftovers.
+ELI: And it's worse in the middle of the body, so without a fix, the middle looks falsely dark. You'd think there's less tracer in there. There isn't. You just lost more of it.
+SAM: And this is where the CT comes in. You already have a picture that shows how much every bit of that body blocks X rays.
+MAYA: A map of the fog.
+ELI: Right. So the software takes that map, and it works out, along this line, we would've lost ninety four percent. So multiply that back up. Do it for every line.
+MAYA: Hang on. So the thing getting corrected is...
+ELI: The PET.
+MAYA: The PET. Not the CT.
+ELI: The CT's fine! Nobody's correcting the CT.
+MAYA: See, that's what got me! You say CT attenuation correction, and it sounds like you're fixing the CT.
+SAM: It's a terrible name. It should be, correcting the PET for attenuation, using the CT. But nobody's going to say that at seven in the morning.
+REID: Can I be annoying?
+MAYA: When have you ever asked?
+REID: Last episode, Eli said PET brings a ruler. Now the CT's the one doing the measuring. Which is it?
+ELI: Okay. Fair. That was sloppy of me. They're both measuring, but they're measuring different things. The CT measures the body. How much it blocks. The PET measures the tracer. How much of it is there, how fast it's going in.
+REID: So the PET does the counting.
+ELI: And the CT tells it how many counts the body hid. If the map's wrong, the count's wrong. That's what episode one was about, the liver that showed up in the lung.
+MAYA: And does SPECT do the same thing? Same name?
+SAM: Same name, same idea. If there's a CT on the camera, you can use it. But a lot of SPECT still gets read without it. PET, you basically always do it, because without it your SUV means nothing.
+ELI: And SPECT's harder. In PET you get two photons, going opposite ways, and between them they always cross the whole body. So it doesn't matter how deep the lamp is. In SPECT you get one. If it started near the skin, it's an easy trip. If it started deep, it's a long one. And you don't know in advance which.
+MAYA: What did they do before there was a CT on the thing?
+ELI: They'd spin a radioactive rod around the patient, and see what got through to the other side. It worked. It was slow, and it was really noisy.
+SAM: I remember those. Patients would fall asleep.
+ELI: There's one catch with using a CT, though, and it's kind of a doorway into today. The CT looks at X rays of around seventy k e V. PET photons are five hundred and eleven. So you have to translate the map from one energy to the other. For water, for muscle, for bone, we know how.
+MAYA: But?
+ELI: But now put iodine in the blood. Contrast. On the CT it lights up like crazy. To a PET photon, it's hardly there. So the software sees this bright stuff and thinks, wow, that must be blocking loads, and it adds counts back that were never lost.
+MAYA: So it makes a fake hot spot?
+REID: [cut] In theory. People checked. One study, fifty four patients, and the average change with contrast in the veins was tiny. Nobody got a false hot spot out of it.
+ELI: Yeah, that's fair. In a normal scan it's small. You'd look at the uncorrected images if something seemed off, and move on.
+ELI: But hold on to the weird bit. The same iodine looks huge at one energy and almost invisible at another.
+MAYA: Why do I feel like that's about to matter?
+SAM: Because Carol's still sitting on that couch.
+[sting]
+{Forty four}
+MAYA: Right. Carol. What does the report actually say?
+SAM: [slow] It says forty four Hounsfield units.
+[beat 1.0]
+MAYA: Water's zero.
+SAM: Water's zero. A plain, boring cyst is a bag of water, so somewhere under twenty. Carol's is forty four.
+MAYA: So it's not a cyst.
+SAM: Well...
+REID: [cut] Careful.
+SAM: Yeah. This is where people go wrong. There are two totally different ways to get to forty four.
+SAM: One. It's a cyst, but the fluid's thick. It bled a bit, years ago. Or it's full of protein. It was forty four before we ever injected anything, and it'll be forty four next Christmas.
+MAYA: And two?
+SAM: Two, it started at about twenty. Then we injected contrast, and it drank some. And you only get to drink if you have a blood supply.
+[beat 0.8]
+MAYA: So something's alive in there.
+SAM: Something's being fed. Yeah.
+[beat 1.0]
+MAYA: And the number's the same.
+SAM: Same number. Same grey. You could put them next to each other on the screen, and I couldn't tell you which was which.
+MAYA: Then why not just look at the scan from before the contrast?
+SAM: There isn't one! She came in with a sore stomach. You don't do a before and after for a sore stomach. You inject, you scan once, she goes home.
+ELI: And if you did it for everyone, just in case, you'd be giving thousands of people an extra scan they didn't need.
+MAYA: So what happens to her?
+SAM: Normally? Come back for another test. A proper kidney CT, before and after, or an MRI. And depending where you live, that's days. Or it's a lot of weeks.
+MAYA: Weeks. With the word mass.
+SAM: I had a woman tell me she'd labelled the photo albums. So her kids would know who everybody was.
+[beat 1.6]
+MAYA: And it was a cyst?
+SAM: It was a cyst.
+[beat 1.2]
+REID: That is my entire argument, by the way.
+MAYA: Go on.
+REID: We do this to people. We find a blob, we use a frightening word, and most of the time it's nothing. And somebody finally counted.
+MAYA: Is this a trial card?
+REID: It's a study, but it's a good one. Twelve hospitals. They went back through twelve thousand CTs, looking for exactly this. A smooth, even looking kidney blob, one to four centimetres, a bit too bright to be water.
+REID: [slow] They could prove the answer in three hundred and forty six of them. Do you want to guess how many turned out to matter?
+MAYA: I don't know. Twenty?
+REID: Zero.
+[beat 1.0]
+MAYA: Zero percent?
+REID: Zero blobs! Not one.
+SAM: It's a really good paper. It's changed how I read.
+MAYA: So we're done? Carol's fine? Can somebody phone her?
+SAM: What was the brightness range, Reid?
+REID: [cut] I was getting to that.
+SAM: What was the range?
+REID: Twenty one to thirty nine.
+SAM: And Carol's...
+MAYA: Forty four.
+[beat 1.0]
+SAM: Forty four.
+REID: Look, it doesn't turn to cancer at forty!
+SAM: No, it doesn't. But you can't take a study that stopped at thirty nine and use it to tell a woman with forty four that she can relax.
+MAYA: He's got you there.
+REID: He has, a bit. And I'll give you the rest of it, before Sam does. They looked backwards, at old scans. And they only had a solid answer for a bit more than half of the patients they found. But for what it covers, it's strong.
+MAYA: So wait, last week we teased this as a thirty unit lesion.
+SAM: We did, and I'm glad it came up. If you've got one that's thirty, on a normal portal venous scan, and it's smooth, and it's the same grey all the way through, the current rules say leave it. That's Bosniak two. No follow up.
+MAYA: And over thirty?
+SAM: Over thirty, or lumpy, or patchy, you have to find out. So thirty isn't a diagnosis. It's the point where you stop shrugging.
+ELI: And there's a trap in the measuring, too. When the kidney's full of contrast, it's blazing. A tiny cyst sitting in the middle of that can read ten units higher than it really is. Just from the glare.
+MAYA: So the cyst looks like it's drinking, and it's not.
+ELI: And the smaller it is, the worse it gets.
+[sting]
+{Two colours of X-ray}
+MAYA: So we've got one number and two stories. How do you split them, without bringing her back?
+ELI: Okay. You remember the weird bit.
+MAYA: Iodine looks huge at one energy, and vanishes at another.
+ELI: So what if you scan her with two?
+[beat 0.8]
+MAYA: Two what?
+ELI: Two energies. A low one and a high one, at basically the same moment. Then look at how each thing changes.
+ELI: Water barely cares. Thick old cyst fluid barely cares. A bit brighter, a bit darker, whatever. But iodine! Iodine goes nuts at the low energy.
+SAM: He's doing the hands.
+ELI: I'm doing the hands. It's because of its electrons. Iodine holds its innermost ones with about thirty three k e V. An X ray with just a bit more energy than that is perfect for ripping one out. So iodine eats low energy X rays for breakfast.
+MAYA: And water can't do that?
+ELI: Water's made of hydrogen and oxygen. Their electrons are held so loosely that there's nothing like that to hit, up where we scan. So iodine has a sort of signature. Hardly anything else in Carol's belly behaves like it.
+MAYA: What about calcium?
+ELI: Ooh. Good. Calcium does it a little. So you do have to watch for stones and calcified walls. But iodine does it a lot more.
+MAYA: So you take the two pictures...
+ELI: And you do the algebra. How much of this pixel is behaving like water, and how much is behaving like iodine? Then you can draw just the iodine. That's an iodine map. If there's no iodine, it's black.
+MAYA: And if you go the other way? Take the iodine out?
+ELI: Then you've got a picture of what she looked like before the injection. We never took it. We worked it out.
+MAYA: That's the virtual non contrast.
+SAM: Which is the scan we were missing.
+[beat 1.0]
+MAYA: Okay, that's really clever.
+ELI: It's so clever. It came out of the seventies, you know. The idea's nearly as old as CT.
+MAYA: How do they get two energies out of one machine, though?
+ELI: Everybody does it differently, and they'll all tell you theirs is best. Some put two tubes in. Some use one tube, and flip the voltage up and down, hundreds of times in a single spin. Some use a detector with two layers, so the soft X rays stop in the top and the hard ones get through to the bottom.
+REID: And what does the flipping one get wrong? Since Maya's going to be asked.
+ELI: The two energies overlap more than you'd like. And the low energy half is short of photons, so it's noisier, and you have to work to balance it. What you get in return is that both pictures come from the same angle, almost the same instant. Breathing doesn't wreck it.
+MAYA: I'm writing that down.
+ELI: Two tubes, you get cleaner separation. But the second one can see a smaller circle, so a big patient can fall outside it.
+MAYA: Writing that down as well.
+SAM: You know the nuclear medicine people have been sorting by energy forever, right?
+MAYA: Have they?
+SAM: Every gamma camera does it. The photon hits the crystal, you measure its energy, and if it's too low, it probably bounced off something on the way, so you throw it out.
+ELI: And if you've got two tracers in there with different energies, you can pull them apart. Same trick as the iodine, really. You ask the photon how much energy it had, and it tells you where it's been.
+[sting]
+{Monday morning}
+MAYA: So does Carol get one of these?
+[beat 0.8]
+SAM: This is the bit that bothers me.
+SAM: Monday morning. Carol's called three times by nine fifteen. Her doctor calls us, and it lands with a radiologist I'll call Priya. And Priya opens the scan, and she looks at the little line of text at the top that says how it was done.
+[beat 0.8]
+SAM: It was dual energy.
+MAYA: What do you mean?
+SAM: The scan. On Thursday. It was already done with two energies.
+[beat 1.2]
+MAYA: No.
+SAM: The scanner did it by default. Nobody had made the iodine map. Nobody had looked. It was a busy night, it was a sore stomach.
+MAYA: So the answer was just... sitting there. The whole weekend.
+SAM: The whole weekend.
+[beat 1.4]
+MAYA: That makes me so angry.
+REID: To be fair to whoever was on...
+MAYA: [cut] No, I know. I know. It's nobody's fault. That's what makes me angry.
+[beat 0.8]
+SAM: And you can't leave it for long, either. The scanner doesn't hang on to that raw data forever. It gets written over. So Priya sits down, and she makes the map.
+[beat 1.0]
+MAYA: And?
+SAM: Before I tell you. Quick one, for the people driving. You've got the iodine map up. If Carol's lesion is a thick old cyst, what do you see on the map? And what should the virtual non contrast read?
+[beat 5.0]
+MAYA: The map should be black. No iodine. And the other one should still say about forty four, because it was always forty four.
+SAM: Say it goes the other way. Something's drinking.
+MAYA: Then the map glows. And when you take the iodine out, the number drops.
+ELI: She's good!
+MAYA: Sam. What did Priya see?
+[beat 1.2]
+SAM: [slow] The map was black.
+[beat 1.0]
+SAM: [slow] And without the iodine, it read forty one.
+[beat 0.8]
+MAYA: So it was bright all along.
+SAM: It's an old cyst with some thick fluid in it. It's probably been there since the nineties. Priya picked up the phone herself. Carol didn't say anything for a while, and then she said, so I can cancel the lawyer?
+[beat 1.4]
+MAYA: Oh, my God.
+REID: One nil.
+MAYA: Reid!
+REID: I'm happy for her! I'm also winning.
+[sting]
+{Does it actually work?}
+MAYA: Alright. Take the feelings out of it. If I walk into a hospital and I say, dual energy will sort out your kidney lesions, what's somebody going to throw at me?
+REID: Oh, plenty. Start with the good news. There's a pooled analysis, thirteen studies, nearly a thousand patients. Measuring the iodine caught ninety nine percent of the ones that mattered.
+MAYA: That's enormous.
+REID: And it was right about ninety one percent of the harmless ones. So, very good. Now ask me what they compared it to.
+MAYA: What did they compare it to?
+REID: The ordinary kidney CT. Before, after, subtract. The thing we've done for decades.
+MAYA: And?
+REID: No significant difference.
+[beat 1.0]
+MAYA: So it's no better.
+REID: It's no better. If somebody tells a room full of radiologists that dual energy is more accurate than a proper kidney protocol, they're going to get eaten.
+SAM: But that's the wrong comparison for Carol. Carol didn't have a proper kidney protocol. She had one scan for a stomach ache.
+REID: Yes. Thank you. That's precisely where the authors land. Use it when the blob turns up by accident, and you don't have the before picture.
+MAYA: So what I'm really selling is...
+SAM: The phone call you don't have to make. The second appointment. The weekend.
+REID: I'd still want the caveats, though. Those were small studies, and a second group, from Ottawa, pooled five of them and said most were at risk of bias. They got about ninety seven and ninety five percent, and then they asked for bigger trials.
+ELI: And I have one that hurts my side.
+MAYA: Go on.
+ELI: The virtual non contrast. The one we worked out. It isn't perfect. A team in Boston lined it up against real before pictures, in a hundred and ten patients.
+ELI: The solid tumours, it did really well. It caught just as many as the real thing. But the bright cysts, the Carols. It took off too much. It read them about nine units too dark.
+MAYA: So then it looks like there was a jump. Like it drank.
+ELI: [slow] In more than a third of the bright cysts, it looked like they were enhancing. With the real before picture, it was about one in eight.
+[beat 1.0]
+MAYA: That's the same mistake! That's the exact mistake we were trying to avoid.
+ELI: I know.
+SAM: So you don't read one without the other. If the virtual picture says it jumped, but the iodine map's black, something's off. You go and get the real scan. Nobody loses a kidney over a calculated picture.
+REID: That was one hospital, one kind of scanner, the two layer kind. And they said it straight out. Don't throw away the real before scan, when you're doing a proper kidney work up.
+MAYA: Okay. So that's me told.
+ELI: It's still clever.
+MAYA: It's still very clever, Eli.
+[sting]
+{Gord}
+[drone heart]
+MAYA: Sam.
+SAM: Yeah.
+MAYA: What about Gord?
+[beat 1.4]
+SAM: Nobody was looking for Gord. He hadn't called. He didn't know there was anything to call about.
+SAM: But Priya's had a weird morning, and she's thinking about that scanner. So before lunch, she pulls the list. Every kidney blob from that week. There are six.
+SAM: Five of them are black.
+[beat 1.6]
+SAM: [slow] Gord's reads forty four. Take the iodine out, and it's nineteen.
+[beat 1.4]
+MAYA: Twenty five.
+SAM: Twenty five units of something that wasn't there before the needle went in. We start to take it seriously at twenty.
+[beat 0.8]
+MAYA: And the map?
+SAM: Faint. That's what I remember about the ones like that. You want it to be dramatic, and it's just a bit of a glow. You could miss it.
+[beat 1.6]
+REID: Okay. Lunch is on me.
+SAM: I don't really want it.
+[beat 1.4]
+[sting]
+{Is it cancer?}
+MAYA: So Gord has cancer.
+ELI: We don't know that.
+MAYA: You just said he lit up!
+ELI: I said there's iodine in it. That means blood's getting in there. Plenty of harmless things have a blood supply. I have a blood supply.
+SAM: He's right. When surgeons take out kidney lumps that size, two to three centimetres, because the scan looks like cancer, about one in five comes back benign.
+MAYA: One in five? They've already had the operation?
+SAM: It's already in the jar.
+[beat 1.0]
+REID: And it goes the other way as well. Even when it is cancer, a small one is often in no hurry. There's a registry from the States called DISSRM. Nearly five hundred patients with small kidney masses, and they picked. Treat it now, or watch it.
+REID: [slow] At five years, deaths from kidney cancer. One percent in the group who had it treated. None in the group who watched.
+MAYA: None? Then why would anybody operate?
+SAM: [cut] Whoa, whoa. Hang on.
+REID: Yes, before you tattoo that on yourself. They chose their own group. Nobody flipped a coin. The watchers were older, sicker, and their lumps were smaller. More of them died of other things. And five years is short for a slow cancer.
+SAM: So I wouldn't tell Gord to ignore it. I'd tell him he has time to think. That's a very different phone call.
+MAYA: But he still doesn't know what it is.
+SAM: No. And I'll tell you what he'd ask. They all ask it. Can't you just look?
+[beat 1.0]
+MAYA: Well, can we?
+ELI: We're getting there. And this is where your two jobs crash into each other, Maya. CT can tell you it's being fed. It has a much harder time telling you what it is. For that, you'd want to send something in that sticks to one kind of cell.
+MAYA: A tracer.
+SAM: So there's a SPECT CT version, and it's lovely, because it uses sestamibi. The same stuff we use for hearts.
+MAYA: On a kidney?
+SAM: One of the harmless ones, oncocytoma, is stuffed with mitochondria. Sestamibi loves mitochondria. So the benign one lights up, and most of the cancers stay cold.
+MAYA: Wait, so hot is good?
+SAM: Hot is good, for once.
+REID: How good?
+SAM: The first proper test was fifty patients. It caught five out of six of the oncocytomas. Since then somebody's pooled eight studies, almost five hundred people, and it comes out around eighty nine percent both ways.
+REID: And the authors said keep it in research for now, because the evidence was weak. So don't put it on a slide as routine.
+SAM: Agreed.
+ELI: And it's SPECT CT, so you've got your fog map again. A lump at the back of the kidney, under all that tissue, would look falsely cold without it.
+MAYA: Oh, that's nice. And falsely cold means...
+ELI: Means you'd call it cancer.
+MAYA: Because hot is good. Wow. Okay. So the correction could change what you tell the guy.
+[beat 1.0]
+REID: And then there's the PET one. This one gets a proper card, because people are going to ask you about it.
+REID: It's called ZIRCON. You take an antibody that grabs a protein on clear cell kidney cancer, the most common kind. You bolt on zirconium eighty nine. You inject it, and then you wait about five days.
+MAYA: Five days?
+ELI: Antibodies are huge. They take days to find the place and settle in. Fluorine would've died on day one. Zirconium's half life is a bit over three days, so it's still glowing when the antibody finally turns up.
+REID: [slow] Three hundred patients got the injection. Thirty six centres, nine countries, and Canada was one of them.
+[beat 0.8]
+REID: [slow] It found about eighty six percent of the clear cell cancers. When it was something else, it got that right about eighty seven percent of the time.
+[beat 0.6]
+REID: And even the gloomy end of the error bars is over eighty, for both.
+MAYA: That's strong.
+REID: It's strong, and everybody had surgery, so they had the actual answer in the jar. That's as good as proof gets for a scan. Now, the pushback. The company paid for it. It wasn't tested head to head against another scan. And every one of those patients was already booked for an operation, so it doesn't tell you it saves anybody from one.
+MAYA: Can I sell it?
+REID: You can't buy it. As of this month it isn't approved anywhere. The Americans turned it down last year, over manufacturing, and the company's just sent the application back in.
+SAM: And it wouldn't settle things for Gord, either.
+MAYA: Why not?
+SAM: Because it only looks for clear cell. And clear cell usually drinks like a sailor. It lights up bright. Gord's was faint.
+ELI: Which smells like a different kind. Papillary. They tend to take up a lot less iodine.
+MAYA: So if you did the fancy PET and it came back cold...
+SAM: You might tell him he's fine. And you'd be wrong.
+[beat 1.4]
+MAYA: That gave me a chill.
+[sting]
+{What do I ask the customer?}
+MAYA: Okay. I've got a meeting. A hospital, they've got a dual energy scanner, or they're thinking about one. What would you want me to ask them?
+SAM: Ask them who makes the iodine map. Because if the answer is, the radiologist can, if they want to, then nobody does. It's eleven at night, and there are forty scans waiting.
+ELI: Ask if it's on by default. For every belly, or only when somebody remembers. You can't go back and scan Thursday again.
+REID: Ask them how many people they call back for a kidney thing that turned out to be nothing. I bet they don't know. And I'd bet that's the number that gets the money approved.
+MAYA: And if they tell me it's more accurate than their kidney protocol?
+REID: Then you be the grown up, and say, the studies don't show that.
+MAYA: That's going to hurt.
+REID: They'll believe the next thing you say, though.
+[beat 1.0]
+[sting]
+{The call}
+MAYA: So how does it end?
+SAM: Gord?
+MAYA: Gord.
+[beat 1.0]
+SAM: Priya called him. He was in the garage. He thought it was about a bill.
+SAM: They did a biopsy, and it was papillary. Small, and it hadn't gone anywhere. He could have it out, or freeze it, or watch it for a while. He asked good questions. He asked if he could still go to Florida.
+MAYA: And can he go?
+SAM: He's going to Florida.
+[beat 1.2]
+SAM: And then, right at the end, he said, can I ask you something? And I said, sure. And he said, who was supposed to call me?
+[beat 2.0]
+MAYA: What did you tell him?
+SAM: I told him the truth. I said, I don't think anybody was.
+[beat 2.4]
+[sting]
+{Before you go}
+MAYA: Okay. If you're walking, or you're driving, and you only keep a bit of this.
+MAYA: When somebody says attenuation correction, it's the PET that's being corrected, or the SPECT. The CT's the map of what got in the way.
+ELI: The fog.
+MAYA: The fog. And with a kidney, or really with anything that's glowing on a contrast scan, ask what it looked like before. If nobody took that picture, two energies might be able to give it to you.
+SAM: And if there's iodine in it, something's feeding it. You still don't know what it is.
+REID: And thirty nine is where my study stops.
+MAYA: You're never going to let that go, are you?
+REID: I bought lunch. I'm allowed.
+[beat 0.8]
+MAYA: There's a short quiz right after this one. Next time, we stay on that last thing. Asking each photon how much energy it had. There's a new kind of CT that does it for every single one.
+REID: And costs a fortune.
+ELI: And it's basically what the nuclear people have been doing for sixty years. They're going to be unbearable about it.
+MAYA: Can't wait. I'm Maya. Go and check your list for Gord.
+[theme_out]

@@ -1,5 +1,6 @@
 # Renders a Coincidence episode script into a mixed WAV.
 # python3 render.py <script.txt> <lexicon.txt> <out.wav> [max_lines]
+# "[cut]" at the start of a line makes it interrupt the line before.
 # "{Chapter title}" marks a chapter; "[drone heart]" adds a soft heartbeat to the bed.
 # Script lines: "SPEAKER: text", "[sting]", "[theme]", "[theme_out]", "[drone]" (bed until next sting), "[beat 1.2]".
 import sys, os, re, random, wave
@@ -137,6 +138,7 @@ def main():
         if len(a) == 0: print('EMPTY:', text, file=sys.stderr); continue
         a = a / (np.sqrt(np.mean(a ** 2)) + 1e-9) * 0.08 * gain
         gap = 0.0 if prev is None else (0.32 if prev == who else rng.uniform(0.10, 0.28))
+        if '[cut]' in it and prev is not None: gap = -0.22  # interrupts the line before
         pos += gap
         voice.append((int(pos * SR), a)); pos += len(a) / SR; prev = who
     if bed_start is not None: music.append((int(bed_start * SR), drone(pos - bed_start + 1.0)))

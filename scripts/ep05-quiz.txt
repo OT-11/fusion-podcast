@@ -1,0 +1,27 @@
+# Fusion, Episode 5 quiz. Same sources as ep05.txt. Cast: MAYA, ELI, SAM, REID.
+
+[theme]
+MAYA: Quick quiz on episode five. Five questions. Say your answer out loud, even if you're on a bus.
+[sting]
+MAYA: A customer asks why it's called attenuation correction, when the CT looks perfectly fine to them. What do you say?
+[beat 5.0]
+ELI: The CT is fine. It's the PET that's getting corrected, or the SPECT. The body swallowed some of the light, and the CT shows how much, so you can put it back.
+[sting]
+MAYA: Two kidney lesions, both forty four Hounsfield units, both scanned once, after contrast. Give me the two ways to get to forty four.
+[beat 6.0]
+SAM: Either it's thick old fluid, and it was forty four before you started. Or it was about twenty, and it took up iodine, which means it has a blood supply.
+[sting]
+MAYA: You make the iodine map, and the lesion's black. The virtual non contrast says forty one. Carol, or Gord?
+[beat 5.0]
+SAM: Carol. No iodine, and it was bright all along. Gord had a faint glow, and he dropped to nineteen.
+[sting]
+MAYA: This one's for a meeting. A colleague says dual energy is more accurate than a proper before and after kidney CT. What does the evidence say?
+[beat 6.0]
+REID: No significant difference, when they pooled the studies. Where it helps is when nobody did the before scan. You might save that person a second visit.
+[sting]
+MAYA: Last one. Gord's lesion has iodine in it. Does Gord have cancer?
+[beat 5.0]
+ELI: You can't tell from that. Iodine means blood's getting in. Some harmless lumps have a blood supply too.
+SAM: About one in five that size turn out benign, even after surgery for suspected cancer. Gord needed the biopsy.
+MAYA: That's your lot. If you missed the fourth one, go back and listen to Reid being smug. See you next time.
+[theme_out]

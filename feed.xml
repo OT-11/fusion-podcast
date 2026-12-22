@@ -13,6 +13,66 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>5. Quick quiz: The Iodine That Isn&#x27;t There</title>
+      <description>Five questions on episode 5, each with a pause, the answer and the why.
+
+Sources:
+Same sources as episode 5.</description>
+      <itunes:summary>Five questions on episode 5, each with a pause, the answer and the why.
+
+Sources:
+Same sources as episode 5.</itunes:summary>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <guid isPermaLink="false">fusion-ep05-quiz-1</guid>
+      <pubDate>Tue, 22 Dec 2026 23:23:51 +0000</pubDate>
+      <enclosure url="https://ot-11.github.io/fusion-podcast/episodes/ep05-quiz.mp3" length="1708200" type="audio/mpeg"/>
+      <itunes:duration>00:02:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>5. The Iodine That Isn&#x27;t There</title>
+      <description>Two people, two kidney lesions, the same brightness on the scan. One of them has cancer. Starts with why it&#x27;s called attenuation correction and what the CT and the PET each measure. Then what 44 Hounsfield units can and can&#x27;t tell you, how two X-ray energies pull the iodine out of a picture, iodine maps and virtual non-contrast (and where they fool you), and the SPECT and PET tracers trying to say what a lump is. The patients are composites.
+
+Sources:
+Attenuation correction with CT: Kinahan PE et al. Semin Nucl Med 2003. doi 10.1053/snuc.2003.127307
+IV contrast and PET/CT attenuation correction: Yau YY et al. J Nucl Med 2005;46:283-291.
+Bosniak 2019: Silverman SG et al. Radiology 2019. doi 10.1148/radiol.2019182646
+Homogeneous masses of 21-39 HU, 12 institutions: Corwin MT et al. AJR 2021. doi 10.2214/AJR.20.24245
+Cyst pseudoenhancement: Patel J et al. AJR 2014. doi 10.2214/AJR.13.10915
+Dual-energy CT for renal masses, meta-analyses: Bellini D et al. AJR 2019, doi 10.2214/AJR.18.20625; Salameh JP et al. AJR 2019, doi 10.2214/AJR.18.20527
+Virtual vs true unenhanced: Cao J et al. AJR 2022. doi 10.2214/AJR.21.27272
+How dual-energy scanners work: McCollough CH et al. Radiology 2015. doi 10.1148/radiol.2015142631
+Iodine in clear cell vs papillary cancer: Mileto A et al. Radiology 2014. doi 10.1148/radiol.14140171
+Benign masses at surgery: Johnson DC et al. J Urol 2015. doi 10.1016/j.juro.2014.07.102
+DISSRM registry: Pierorazio PM et al. Eur Urol 2015. doi 10.1016/j.eururo.2015.02.001
+Sestamibi SPECT/CT: Gorin MA et al. Eur Urol 2016, doi 10.1016/j.eururo.2015.08.056; Basile G et al. Eur Urol 2024, doi 10.1016/j.eururo.2023.07.013
+ZIRCON: Shuch B et al. Lancet Oncol 2024. doi 10.1016/S1470-2045(24)00402-9; approval status, Urology Times, 15 Dec 2026.</description>
+      <itunes:summary>Two people, two kidney lesions, the same brightness on the scan. One of them has cancer. Starts with why it&#x27;s called attenuation correction and what the CT and the PET each measure. Then what 44 Hounsfield units can and can&#x27;t tell you, how two X-ray energies pull the iodine out of a picture, iodine maps and virtual non-contrast (and where they fool you), and the SPECT and PET tracers trying to say what a lump is. The patients are composites.
+
+Sources:
+Attenuation correction with CT: Kinahan PE et al. Semin Nucl Med 2003. doi 10.1053/snuc.2003.127307
+IV contrast and PET/CT attenuation correction: Yau YY et al. J Nucl Med 2005;46:283-291.
+Bosniak 2019: Silverman SG et al. Radiology 2019. doi 10.1148/radiol.2019182646
+Homogeneous masses of 21-39 HU, 12 institutions: Corwin MT et al. AJR 2021. doi 10.2214/AJR.20.24245
+Cyst pseudoenhancement: Patel J et al. AJR 2014. doi 10.2214/AJR.13.10915
+Dual-energy CT for renal masses, meta-analyses: Bellini D et al. AJR 2019, doi 10.2214/AJR.18.20625; Salameh JP et al. AJR 2019, doi 10.2214/AJR.18.20527
+Virtual vs true unenhanced: Cao J et al. AJR 2022. doi 10.2214/AJR.21.27272
+How dual-energy scanners work: McCollough CH et al. Radiology 2015. doi 10.1148/radiol.2015142631
+Iodine in clear cell vs papillary cancer: Mileto A et al. Radiology 2014. doi 10.1148/radiol.14140171
+Benign masses at surgery: Johnson DC et al. J Urol 2015. doi 10.1016/j.juro.2014.07.102
+DISSRM registry: Pierorazio PM et al. Eur Urol 2015. doi 10.1016/j.eururo.2015.02.001
+Sestamibi SPECT/CT: Gorin MA et al. Eur Urol 2016, doi 10.1016/j.eururo.2015.08.056; Basile G et al. Eur Urol 2024, doi 10.1016/j.eururo.2023.07.013
+ZIRCON: Shuch B et al. Lancet Oncol 2024. doi 10.1016/S1470-2045(24)00402-9; approval status, Urology Times, 15 Dec 2026.</itunes:summary>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">fusion-ep05-1</guid>
+      <pubDate>Tue, 22 Dec 2026 23:22:51 +0000</pubDate>
+      <enclosure url="https://ot-11.github.io/fusion-podcast/episodes/ep05.mp3" length="18016854" type="audio/mpeg"/>
+      <itunes:duration>00:25:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>4. Quick quiz: The Heart That Won&#x27;t Hold Still</title>
       <description>Five questions on episode 4, each with a pause, the answer and the why. Includes the answers to the two drive questions.
 
