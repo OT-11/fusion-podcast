@@ -14,7 +14,7 @@ SAM: Mass. Left kidney. Two centimetres. Indeterminate.
 SAM: Her doctor's office opens Monday at nine.
 [beat 1.2]
 SAM: Now, same week, same hospital, there's a man called Gord. Gord has the same scan, and it finds nearly the same thing. Two centimetres, in the kidney, same brightness. Except in Gord's report it's one line, at the bottom of page two. Probably a cyst.
-SAM: And nobody calls Gord at all.
+SAM: Nobody had checked. And nobody calls Gord at all.
 [beat 1.0]
 SAM: One of those two people has cancer.
 [beat 1.4]
@@ -152,11 +152,11 @@ ELI: And the smaller it is, the worse it gets.
 {Two colours of X-ray}
 MAYA: So we've got one number and two stories. How do you split them, without bringing her back?
 ELI: Okay. You remember the weird bit.
-MAYA: Iodine looks huge at one energy, and vanishes at another.
+MAYA: Iodine looks huge on a CT, and nearly disappears at PET energies.
 ELI: So what if you scan her with two?
 [beat 0.8]
 MAYA: Two what?
-ELI: Two energies. A low one and a high one, at basically the same moment. Then look at how each thing changes.
+ELI: Two X ray energies. A low one and a high one, at basically the same moment. They're much closer together than CT and PET, so the iodine won't disappear. But it'll change a lot, and that's what we're after.
 ELI: Water barely cares. Thick old cyst fluid barely cares. A bit brighter, a bit darker, whatever. But iodine! Iodine goes nuts at the low energy.
 SAM: He's doing the hands.
 ELI: I'm doing the hands. It's because of its electrons. Iodine holds its innermost ones with about thirty three k e V. An X ray with just a bit more energy than that is perfect for ripping one out. So iodine eats low energy X rays for breakfast.
@@ -183,7 +183,7 @@ MAYA: Writing that down as well.
 SAM: You know the nuclear medicine people have been sorting by energy forever, right?
 MAYA: Have they?
 SAM: Every gamma camera does it. The photon hits the crystal, you measure its energy, and if it's too low, it probably bounced off something on the way, so you throw it out.
-ELI: And if you've got two tracers in there with different energies, you can pull them apart. Same trick as the iodine, really. You ask the photon how much energy it had, and it tells you where it's been.
+ELI: And if you've got two tracers in there with different energies, you can pull them apart. It's a cousin of the iodine trick. There, you watch how a material blocks two energies. Here, you're reading the energy of each photon that arrives.
 [sting]
 {Monday morning}
 MAYA: So does Carol get one of these?
@@ -238,7 +238,7 @@ MAYA: And?
 REID: No significant difference.
 [beat 1.0]
 MAYA: So it's no better.
-REID: It's no better. If somebody tells a room full of radiologists that dual energy is more accurate than a proper kidney protocol, they're going to get eaten.
+REID: Careful. Nobody's shown that it's better. They didn't prove the two are equal, either. But if somebody tells a room full of radiologists that dual energy is more accurate than a proper kidney protocol, they're going to get eaten.
 SAM: But that's the wrong comparison for Carol. Carol didn't have a proper kidney protocol. She had one scan for a stomach ache.
 REID: Yes. Thank you. That's precisely where the authors land. Use it when the blob turns up by accident, and you don't have the before picture.
 MAYA: So what I'm really selling is...
@@ -313,7 +313,7 @@ REID: And the authors said keep it in research for now, because the evidence was
 SAM: Agreed.
 ELI: And it's SPECT CT, so you've got your fog map again. A lump at the back of the kidney, under all that tissue, would look falsely cold without it.
 MAYA: Oh, that's nice. And falsely cold means...
-ELI: Means you'd call it cancer.
+ELI: Means it looks more like a cancer than it should.
 MAYA: Because hot is good. Wow. Okay. So the correction could change what you tell the guy.
 [beat 1.0]
 REID: And then there's the PET one. This one gets a proper card, because people are going to ask you about it.
